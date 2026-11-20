@@ -2,16 +2,16 @@
   "schemaVersion": 2,
   "repo": "grimfeld/lifeline",
   "publish": "full",
-  "generatedAt": "2026-11-13T14:21:29.224Z",
-  "tickets": 317,
-  "pullRequests": 145,
-  "integrationPullRequests": 4,
+  "generatedAt": "2026-11-19T00:49:38.782Z",
+  "tickets": 433,
+  "pullRequests": 178,
+  "integrationPullRequests": 14,
   "metrics": {
     "activeTime": {
       "value": {
-        "p50Hours": 2.85,
-        "p90Hours": 4.27,
-        "totalHours": 168.8,
+        "p50Hours": 2.53,
+        "p90Hours": 4.17,
+        "totalHours": 380.2,
         "tickets": [
           {
             "ticket": "PR #9",
@@ -272,19 +272,471 @@
           {
             "ticket": "#434",
             "hours": 2.85
+          },
+          {
+            "ticket": "PR #442",
+            "hours": 2.78
+          },
+          {
+            "ticket": "#404",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#407",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#408",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#409",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#410",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#411",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#412",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#413",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#414",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#415",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#416",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#417",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#418",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#419",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#420",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#421",
+            "hours": 4.17
+          },
+          {
+            "ticket": "#481",
+            "hours": 0.76
+          },
+          {
+            "ticket": "#465",
+            "hours": 0.72
+          },
+          {
+            "ticket": "#466",
+            "hours": 0.72
+          },
+          {
+            "ticket": "#470",
+            "hours": 0.72
+          },
+          {
+            "ticket": "#477",
+            "hours": 0.72
+          },
+          {
+            "ticket": "#480",
+            "hours": 0.81
+          },
+          {
+            "ticket": "#467",
+            "hours": 0.02
+          },
+          {
+            "ticket": "#468",
+            "hours": 0.02
+          },
+          {
+            "ticket": "#469",
+            "hours": 0.02
+          },
+          {
+            "ticket": "#471",
+            "hours": 0.02
+          },
+          {
+            "ticket": "#474",
+            "hours": 0.02
+          },
+          {
+            "ticket": "#475",
+            "hours": 0.02
+          },
+          {
+            "ticket": "#476",
+            "hours": 0.02
+          },
+          {
+            "ticket": "#482",
+            "hours": 0.02
+          },
+          {
+            "ticket": "#473",
+            "hours": 0.2
+          },
+          {
+            "ticket": "PR #449",
+            "hours": 0.47
+          },
+          {
+            "ticket": "#444",
+            "hours": 0.64
+          },
+          {
+            "ticket": "#446",
+            "hours": 0.64
+          },
+          {
+            "ticket": "#447",
+            "hours": 0.64
+          },
+          {
+            "ticket": "#456",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#457",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#458",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#459",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#460",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#461",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#462",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#463",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#464",
+            "hours": 2.53
+          },
+          {
+            "ticket": "#450",
+            "hours": 1.22
+          },
+          {
+            "ticket": "#451",
+            "hours": 1.22
+          },
+          {
+            "ticket": "#452",
+            "hours": 1.22
+          },
+          {
+            "ticket": "#453",
+            "hours": 1.22
+          },
+          {
+            "ticket": "#454",
+            "hours": 1.22
+          },
+          {
+            "ticket": "#472",
+            "hours": 1.22
+          },
+          {
+            "ticket": "PR #542",
+            "hours": 2.35
+          },
+          {
+            "ticket": "#497",
+            "hours": 1.88
+          },
+          {
+            "ticket": "#517",
+            "hours": 1.88
+          },
+          {
+            "ticket": "#518",
+            "hours": 1.88
+          },
+          {
+            "ticket": "#519",
+            "hours": 1.88
+          },
+          {
+            "ticket": "#530",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#531",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#532",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#533",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#534",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#535",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#536",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#537",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#538",
+            "hours": 4.16
+          },
+          {
+            "ticket": "#539",
+            "hours": 4.16
+          },
+          {
+            "ticket": "PR #556",
+            "hours": 0.08
+          },
+          {
+            "ticket": "#558",
+            "hours": 0.69
+          },
+          {
+            "ticket": "#565",
+            "hours": 0.69
+          },
+          {
+            "ticket": "#566",
+            "hours": 0.69
+          },
+          {
+            "ticket": "#567",
+            "hours": 0.69
+          },
+          {
+            "ticket": "#559",
+            "hours": 0.46
+          },
+          {
+            "ticket": "#568",
+            "hours": 0.46
+          },
+          {
+            "ticket": "#569",
+            "hours": 0.46
+          },
+          {
+            "ticket": "#570",
+            "hours": 0.46
+          },
+          {
+            "ticket": "#562",
+            "hours": 0.24
+          },
+          {
+            "ticket": "#578",
+            "hours": 0.24
+          },
+          {
+            "ticket": "#579",
+            "hours": 0.24
+          },
+          {
+            "ticket": "#561",
+            "hours": 0.51
+          },
+          {
+            "ticket": "#574",
+            "hours": 0.51
+          },
+          {
+            "ticket": "#575",
+            "hours": 0.51
+          },
+          {
+            "ticket": "#576",
+            "hours": 0.51
+          },
+          {
+            "ticket": "#577",
+            "hours": 0.51
+          },
+          {
+            "ticket": "#560",
+            "hours": 0.28
+          },
+          {
+            "ticket": "#571",
+            "hours": 0.28
+          },
+          {
+            "ticket": "#572",
+            "hours": 0.28
+          },
+          {
+            "ticket": "#573",
+            "hours": 0.28
+          },
+          {
+            "ticket": "#563",
+            "hours": 0.92
+          },
+          {
+            "ticket": "#580",
+            "hours": 0.92
+          },
+          {
+            "ticket": "#581",
+            "hours": 0.92
+          },
+          {
+            "ticket": "#582",
+            "hours": 0.92
+          },
+          {
+            "ticket": "#583",
+            "hours": 0.92
+          },
+          {
+            "ticket": "#584",
+            "hours": 0.92
+          },
+          {
+            "ticket": "PR #598",
+            "hours": 2.11
+          },
+          {
+            "ticket": "#487",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#494",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#495",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#499",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#500",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#501",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#502",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#503",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#504",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#505",
+            "hours": 2.76
+          },
+          {
+            "ticket": "#596",
+            "hours": 0.74
+          },
+          {
+            "ticket": "#607",
+            "hours": 0.74
+          },
+          {
+            "ticket": "#602",
+            "hours": 1.14
+          },
+          {
+            "ticket": "#604",
+            "hours": 1.31
+          },
+          {
+            "ticket": "#564",
+            "hours": 0.38
+          },
+          {
+            "ticket": "#585",
+            "hours": 0.38
+          },
+          {
+            "ticket": "#605",
+            "hours": 1.5
+          },
+          {
+            "ticket": "#606",
+            "hours": 1.42
+          },
+          {
+            "ticket": "#603",
+            "hours": 1.25
           }
         ]
       },
       "coverage": {
-        "tickets": 65,
-        "of": 317
+        "tickets": 178,
+        "of": 433
       }
     },
     "estimatedActiveTime": {
       "value": {
         "p50Hours": 1.06,
         "p90Hours": 2.8,
-        "totalHours": 260,
+        "totalHours": 260.1,
         "tickets": [
           {
             "ticket": "PR #14",
@@ -1021,31 +1473,39 @@
           {
             "ticket": "PR #440",
             "hours": 0.01
+          },
+          {
+            "ticket": "PR #405",
+            "hours": 0
+          },
+          {
+            "ticket": "PR #554",
+            "hours": 0.12
           }
         ]
       },
       "coverage": {
-        "tickets": 184,
-        "of": 317
+        "tickets": 186,
+        "of": 433
       }
     },
     "leadTime": {
       "value": {
-        "p50Hours": 10.4,
-        "p90Hours": 114.7,
+        "p50Hours": 10.3,
+        "p90Hours": 119.5,
         "phases": {
-          "tickets": 251,
+          "tickets": 364,
           "queue": {
             "p50Hours": 0.3,
-            "share": 0.018
+            "share": 0.023
           },
           "work": {
             "p50Hours": 6.1,
-            "share": 0.656
+            "share": 0.594
           },
           "landing": {
-            "p50Hours": 1.9,
-            "share": 0.326
+            "p50Hours": 1.8,
+            "share": 0.384
           }
         },
         "tickets": [
@@ -2805,12 +3265,803 @@
             "queueHours": 0,
             "workHours": 119.5,
             "landingHours": 0
+          },
+          {
+            "ticket": "#404",
+            "hours": 139.3,
+            "queueHours": 0,
+            "workHours": 25,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#407",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#408",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#409",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#410",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#411",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#412",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#413",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#414",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#415",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#416",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#417",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#418",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#419",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#420",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "#421",
+            "hours": 139.2,
+            "queueHours": 0,
+            "workHours": 24.9,
+            "landingHours": 114.3
+          },
+          {
+            "ticket": "PR #405",
+            "hours": 140.5,
+            "queueHours": 0,
+            "workHours": 0,
+            "landingHours": 140.5
+          },
+          {
+            "ticket": "#481",
+            "hours": 3.6,
+            "queueHours": 1.6,
+            "workHours": 1.1,
+            "landingHours": 0.9
+          },
+          {
+            "ticket": "#465",
+            "hours": 3.8,
+            "queueHours": 2.1,
+            "workHours": 0.7,
+            "landingHours": 1
+          },
+          {
+            "ticket": "#466",
+            "hours": 3.8,
+            "queueHours": 2.1,
+            "workHours": 0.7,
+            "landingHours": 1
+          },
+          {
+            "ticket": "#470",
+            "hours": 3.8,
+            "queueHours": 2,
+            "workHours": 0.7,
+            "landingHours": 1
+          },
+          {
+            "ticket": "#477",
+            "hours": 3.7,
+            "queueHours": 2,
+            "workHours": 0.7,
+            "landingHours": 1
+          },
+          {
+            "ticket": "#480",
+            "hours": 3.6,
+            "queueHours": 2.1,
+            "workHours": 0.8,
+            "landingHours": 0.7
+          },
+          {
+            "ticket": "#467",
+            "hours": 3.8,
+            "queueHours": 1.2,
+            "workHours": 0,
+            "landingHours": 2.6
+          },
+          {
+            "ticket": "#468",
+            "hours": 3.8,
+            "queueHours": 1.2,
+            "workHours": 0,
+            "landingHours": 2.6
+          },
+          {
+            "ticket": "#469",
+            "hours": 3.8,
+            "queueHours": 1.2,
+            "workHours": 0,
+            "landingHours": 2.6
+          },
+          {
+            "ticket": "#471",
+            "hours": 3.8,
+            "queueHours": 1.2,
+            "workHours": 0,
+            "landingHours": 2.6
+          },
+          {
+            "ticket": "#474",
+            "hours": 3.7,
+            "queueHours": 1.1,
+            "workHours": 0,
+            "landingHours": 2.6
+          },
+          {
+            "ticket": "#475",
+            "hours": 3.7,
+            "queueHours": 1.1,
+            "workHours": 0,
+            "landingHours": 2.6
+          },
+          {
+            "ticket": "#476",
+            "hours": 3.7,
+            "queueHours": 1.1,
+            "workHours": 0,
+            "landingHours": 2.6
+          },
+          {
+            "ticket": "#482",
+            "hours": 3.6,
+            "queueHours": 1,
+            "workHours": 0,
+            "landingHours": 2.6
+          },
+          {
+            "ticket": "#473",
+            "hours": 3.7,
+            "queueHours": 1.1,
+            "workHours": 0.2,
+            "landingHours": 2.4
+          },
+          {
+            "ticket": "PR #449",
+            "hours": 27.3,
+            "queueHours": 0,
+            "workHours": 23.5,
+            "landingHours": 3.8
+          },
+          {
+            "ticket": "#444",
+            "hours": 27.5,
+            "queueHours": 0.1,
+            "workHours": 7.9,
+            "landingHours": 19.4
+          },
+          {
+            "ticket": "#446",
+            "hours": 27.4,
+            "queueHours": 0.1,
+            "workHours": 7.9,
+            "landingHours": 19.4
+          },
+          {
+            "ticket": "#447",
+            "hours": 27.4,
+            "queueHours": 0.1,
+            "workHours": 7.9,
+            "landingHours": 19.4
+          },
+          {
+            "ticket": "#456",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.3,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#457",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.2,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#458",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.2,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#459",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.2,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#460",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.2,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#461",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.2,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#462",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.2,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#463",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.2,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#464",
+            "hours": 8.1,
+            "queueHours": 0,
+            "workHours": 3.2,
+            "landingHours": 4.9
+          },
+          {
+            "ticket": "#450",
+            "hours": 24.2,
+            "queueHours": 0.2,
+            "workHours": 12.3,
+            "landingHours": 11.7
+          },
+          {
+            "ticket": "#451",
+            "hours": 24,
+            "queueHours": 0,
+            "workHours": 12.3,
+            "landingHours": 11.7
+          },
+          {
+            "ticket": "#452",
+            "hours": 24,
+            "queueHours": 0,
+            "workHours": 12.3,
+            "landingHours": 11.7
+          },
+          {
+            "ticket": "#453",
+            "hours": 24,
+            "queueHours": 0,
+            "workHours": 12.3,
+            "landingHours": 11.7
+          },
+          {
+            "ticket": "#454",
+            "hours": 24,
+            "queueHours": 0,
+            "workHours": 12.3,
+            "landingHours": 11.7
+          },
+          {
+            "ticket": "#472",
+            "hours": 8.5,
+            "queueHours": 0,
+            "workHours": 0,
+            "landingHours": 8.5
+          },
+          {
+            "ticket": "#497",
+            "hours": 68.3,
+            "queueHours": 0,
+            "workHours": 67.1,
+            "landingHours": 1.2
+          },
+          {
+            "ticket": "#517",
+            "hours": 67.6,
+            "queueHours": 0,
+            "workHours": 66.4,
+            "landingHours": 1.2
+          },
+          {
+            "ticket": "#518",
+            "hours": 67.6,
+            "queueHours": 0,
+            "workHours": 66.4,
+            "landingHours": 1.2
+          },
+          {
+            "ticket": "#519",
+            "hours": 67.6,
+            "queueHours": 0,
+            "workHours": 66.4,
+            "landingHours": 1.2
+          },
+          {
+            "ticket": "PR #554",
+            "hours": 0.7,
+            "queueHours": 0,
+            "workHours": 0.1,
+            "landingHours": 0.6
+          },
+          {
+            "ticket": "#530",
+            "hours": 50.6,
+            "queueHours": 7.2,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#531",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#532",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#533",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#534",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#535",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#536",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#537",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#538",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "#539",
+            "hours": 50.4,
+            "queueHours": 7,
+            "workHours": 41.7,
+            "landingHours": 1.7
+          },
+          {
+            "ticket": "PR #556",
+            "hours": 1.2,
+            "queueHours": 0,
+            "workHours": 0.4,
+            "landingHours": 0.8
+          },
+          {
+            "ticket": "#558",
+            "hours": 2.7,
+            "queueHours": 0.5,
+            "workHours": 0.8,
+            "landingHours": 1.3
+          },
+          {
+            "ticket": "#565",
+            "hours": 2.5,
+            "queueHours": 0.4,
+            "workHours": 0.8,
+            "landingHours": 1.3
+          },
+          {
+            "ticket": "#566",
+            "hours": 2.5,
+            "queueHours": 0.4,
+            "workHours": 0.8,
+            "landingHours": 1.3
+          },
+          {
+            "ticket": "#567",
+            "hours": 2.5,
+            "queueHours": 0.4,
+            "workHours": 0.8,
+            "landingHours": 1.3
+          },
+          {
+            "ticket": "#559",
+            "hours": 2.8,
+            "queueHours": 0.7,
+            "workHours": 0.6,
+            "landingHours": 1.6
+          },
+          {
+            "ticket": "#568",
+            "hours": 2.6,
+            "queueHours": 0.4,
+            "workHours": 0.6,
+            "landingHours": 1.6
+          },
+          {
+            "ticket": "#569",
+            "hours": 2.6,
+            "queueHours": 0.4,
+            "workHours": 0.6,
+            "landingHours": 1.6
+          },
+          {
+            "ticket": "#570",
+            "hours": 2.6,
+            "queueHours": 0.4,
+            "workHours": 0.6,
+            "landingHours": 1.6
+          },
+          {
+            "ticket": "#562",
+            "hours": 2.8,
+            "queueHours": 0.7,
+            "workHours": 0.2,
+            "landingHours": 1.9
+          },
+          {
+            "ticket": "#578",
+            "hours": 2.5,
+            "queueHours": 0.4,
+            "workHours": 0.2,
+            "landingHours": 1.9
+          },
+          {
+            "ticket": "#579",
+            "hours": 2.5,
+            "queueHours": 0.4,
+            "workHours": 0.2,
+            "landingHours": 1.9
+          },
+          {
+            "ticket": "#561",
+            "hours": 2.8,
+            "queueHours": 0.7,
+            "workHours": 0.7,
+            "landingHours": 1.5
+          },
+          {
+            "ticket": "#574",
+            "hours": 2.5,
+            "queueHours": 0.3,
+            "workHours": 0.7,
+            "landingHours": 1.5
+          },
+          {
+            "ticket": "#575",
+            "hours": 2.5,
+            "queueHours": 0.3,
+            "workHours": 0.7,
+            "landingHours": 1.5
+          },
+          {
+            "ticket": "#576",
+            "hours": 2.5,
+            "queueHours": 0.3,
+            "workHours": 0.7,
+            "landingHours": 1.5
+          },
+          {
+            "ticket": "#577",
+            "hours": 2.5,
+            "queueHours": 0.3,
+            "workHours": 0.7,
+            "landingHours": 1.5
+          },
+          {
+            "ticket": "#560",
+            "hours": 2.8,
+            "queueHours": 0.7,
+            "workHours": 0.3,
+            "landingHours": 1.9
+          },
+          {
+            "ticket": "#571",
+            "hours": 2.5,
+            "queueHours": 0.4,
+            "workHours": 0.3,
+            "landingHours": 1.9
+          },
+          {
+            "ticket": "#572",
+            "hours": 2.5,
+            "queueHours": 0.4,
+            "workHours": 0.3,
+            "landingHours": 1.9
+          },
+          {
+            "ticket": "#573",
+            "hours": 2.5,
+            "queueHours": 0.4,
+            "workHours": 0.3,
+            "landingHours": 1.9
+          },
+          {
+            "ticket": "#563",
+            "hours": 3.5,
+            "queueHours": 0.7,
+            "workHours": 1.1,
+            "landingHours": 1.8
+          },
+          {
+            "ticket": "#580",
+            "hours": 3.2,
+            "queueHours": 0.3,
+            "workHours": 1.1,
+            "landingHours": 1.8
+          },
+          {
+            "ticket": "#581",
+            "hours": 3.2,
+            "queueHours": 0.3,
+            "workHours": 1.1,
+            "landingHours": 1.8
+          },
+          {
+            "ticket": "#582",
+            "hours": 3.2,
+            "queueHours": 0.3,
+            "workHours": 1.1,
+            "landingHours": 1.8
+          },
+          {
+            "ticket": "#583",
+            "hours": 3.2,
+            "queueHours": 0.3,
+            "workHours": 1.1,
+            "landingHours": 1.8
+          },
+          {
+            "ticket": "#584",
+            "hours": 3.2,
+            "queueHours": 0.3,
+            "workHours": 1.1,
+            "landingHours": 1.8
+          },
+          {
+            "ticket": "PR #598",
+            "hours": 0.8,
+            "queueHours": 0,
+            "workHours": 0.8,
+            "landingHours": 0
+          },
+          {
+            "ticket": "#487",
+            "hours": 76,
+            "queueHours": 2.9,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#494",
+            "hours": 75.3,
+            "queueHours": 2.3,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#495",
+            "hours": 75.1,
+            "queueHours": 2,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#499",
+            "hours": 74.6,
+            "queueHours": 1.5,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#500",
+            "hours": 74.6,
+            "queueHours": 1.5,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#501",
+            "hours": 74.6,
+            "queueHours": 1.5,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#502",
+            "hours": 74.6,
+            "queueHours": 1.5,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#503",
+            "hours": 74.6,
+            "queueHours": 1.5,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#504",
+            "hours": 74.6,
+            "queueHours": 1.5,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#505",
+            "hours": 74.6,
+            "queueHours": 1.5,
+            "workHours": 73,
+            "landingHours": 0.1
+          },
+          {
+            "ticket": "#596",
+            "hours": 7.4,
+            "queueHours": 5.5,
+            "workHours": 0.9,
+            "landingHours": 1.1
+          },
+          {
+            "ticket": "#607",
+            "hours": 2,
+            "queueHours": 0,
+            "workHours": 0.9,
+            "landingHours": 1.1
+          },
+          {
+            "ticket": "#602",
+            "hours": 2.1,
+            "queueHours": 0.1,
+            "workHours": 1.5,
+            "landingHours": 0.4
+          },
+          {
+            "ticket": "#604",
+            "hours": 2.1,
+            "queueHours": 0.1,
+            "workHours": 1.6,
+            "landingHours": 0.4
+          },
+          {
+            "ticket": "#564",
+            "hours": 10,
+            "queueHours": 8,
+            "workHours": 0.4,
+            "landingHours": 1.5
+          },
+          {
+            "ticket": "#585",
+            "hours": 9.6,
+            "queueHours": 7.6,
+            "workHours": 0.4,
+            "landingHours": 1.5
+          },
+          {
+            "ticket": "#605",
+            "hours": 2.1,
+            "queueHours": 0.1,
+            "workHours": 1.6,
+            "landingHours": 0.4
+          },
+          {
+            "ticket": "#606",
+            "hours": 2.1,
+            "queueHours": 0.1,
+            "workHours": 1.6,
+            "landingHours": 0.4
+          },
+          {
+            "ticket": "#603",
+            "hours": 2.1,
+            "queueHours": 0.1,
+            "workHours": 1.5,
+            "landingHours": 0.4
           }
         ]
       },
       "coverage": {
-        "tickets": 251,
-        "of": 317
+        "tickets": 364,
+        "of": 433
       }
     },
     "throughput": {
@@ -2873,21 +4124,26 @@
           },
           {
             "week": "2026-11-09",
-            "tickets": 15,
-            "pullRequests": 4
+            "tickets": 67,
+            "pullRequests": 16
+          },
+          {
+            "week": "2026-11-16",
+            "tickets": 64,
+            "pullRequests": 21
           }
         ]
       },
       "coverage": {
-        "tickets": 317,
-        "of": 317
+        "tickets": 433,
+        "of": 433
       }
     },
     "firstRunCiRate": {
       "value": {
-        "rate": 0.985,
-        "passed": 67,
-        "pullRequests": 68,
+        "rate": 0.941,
+        "passed": 95,
+        "pullRequests": 101,
         "workflow": ".github/workflows/check.yml",
         "perPullRequest": [
           {
@@ -3143,7 +4399,15 @@
             "firstRun": "passed"
           },
           {
+            "pullRequest": 405,
+            "firstRun": "failed"
+          },
+          {
             "pullRequest": 406,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 422,
             "firstRun": "passed"
           },
           {
@@ -3161,19 +4425,143 @@
           {
             "pullRequest": 440,
             "firstRun": "passed"
+          },
+          {
+            "pullRequest": 442,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 448,
+            "firstRun": "failed"
+          },
+          {
+            "pullRequest": 449,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 455,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 478,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 486,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 488,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 498,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 506,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 520,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 528,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 529,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 540,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 542,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 552,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 554,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 556,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 586,
+            "firstRun": "failed"
+          },
+          {
+            "pullRequest": 587,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 590,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 591,
+            "firstRun": "failed"
+          },
+          {
+            "pullRequest": 592,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 593,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 598,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 631,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 632,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 633,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 635,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 636,
+            "firstRun": "passed"
+          },
+          {
+            "pullRequest": 637,
+            "firstRun": "failed"
+          },
+          {
+            "pullRequest": 638,
+            "firstRun": "passed"
           }
         ]
       },
       "coverage": {
-        "tickets": 232,
-        "of": 317
+        "tickets": 348,
+        "of": 433
       }
     },
     "fixCycles": {
       "value": {
-        "perPullRequest": 0.06,
-        "total": 4,
-        "pullRequests": 69,
+        "perPullRequest": 0.28,
+        "total": 29,
+        "pullRequests": 102,
         "withFixCycles": [
           {
             "pullRequest": 228,
@@ -3186,38 +4574,79 @@
           {
             "pullRequest": 327,
             "fixCycles": 1
+          },
+          {
+            "pullRequest": 422,
+            "fixCycles": 12
+          },
+          {
+            "pullRequest": 448,
+            "fixCycles": 2
+          },
+          {
+            "pullRequest": 455,
+            "fixCycles": 1
+          },
+          {
+            "pullRequest": 528,
+            "fixCycles": 2
+          },
+          {
+            "pullRequest": 540,
+            "fixCycles": 4
+          },
+          {
+            "pullRequest": 586,
+            "fixCycles": 1
+          },
+          {
+            "pullRequest": 591,
+            "fixCycles": 1
+          },
+          {
+            "pullRequest": 632,
+            "fixCycles": 1
+          },
+          {
+            "pullRequest": 637,
+            "fixCycles": 1
           }
         ]
       },
       "coverage": {
-        "tickets": 233,
-        "of": 317
+        "tickets": 349,
+        "of": 433
       }
     },
     "scheduledFailures": {
       "value": {
         "failed": 14,
-        "runs": 25,
+        "runs": 31,
         "workflows": [
           {
             "workflow": ".github/workflows/e2e.yml",
             "failed": 14,
-            "runs": 25
+            "runs": 30
+          },
+          {
+            "workflow": ".github/workflows/ship.yml",
+            "failed": 0,
+            "runs": 1
           }
         ]
       },
       "coverage": {
-        "tickets": 317,
-        "of": 317
+        "tickets": 433,
+        "of": 433
       }
     },
     "batchHealth": {
       "value": {
-        "batches": 4,
-        "withCi": 4,
-        "greenOnFirstRun": 4,
-        "greenRate": 1,
-        "dropped": 7,
+        "batches": 14,
+        "withCi": 14,
+        "greenOnFirstRun": 12,
+        "greenRate": 0.857,
+        "dropped": 11,
         "perBatch": [
           {
             "pullRequest": 345,
@@ -3246,12 +4675,69 @@
             "pullRequest": 362,
             "firstRun": "passed",
             "dropped": []
+          },
+          {
+            "pullRequest": 521,
+            "firstRun": "passed",
+            "dropped": []
+          },
+          {
+            "pullRequest": 527,
+            "firstRun": "passed",
+            "dropped": [
+              455,
+              478
+            ]
+          },
+          {
+            "pullRequest": 553,
+            "firstRun": "passed",
+            "dropped": []
+          },
+          {
+            "pullRequest": 555,
+            "firstRun": "passed",
+            "dropped": []
+          },
+          {
+            "pullRequest": 595,
+            "firstRun": "passed",
+            "dropped": []
+          },
+          {
+            "pullRequest": 597,
+            "firstRun": "passed",
+            "dropped": [
+              591
+            ]
+          },
+          {
+            "pullRequest": 599,
+            "firstRun": "passed",
+            "dropped": []
+          },
+          {
+            "pullRequest": 600,
+            "firstRun": "failed",
+            "dropped": [
+              528
+            ]
+          },
+          {
+            "pullRequest": 601,
+            "firstRun": "failed",
+            "dropped": []
+          },
+          {
+            "pullRequest": 639,
+            "firstRun": "passed",
+            "dropped": []
           }
         ]
       },
       "coverage": {
-        "tickets": 317,
-        "of": 317
+        "tickets": 433,
+        "of": 433
       }
     },
     "regressionRate": {
@@ -3263,19 +4749,19 @@
         "perTicket": []
       },
       "coverage": {
-        "tickets": 317,
-        "of": 317
+        "tickets": 433,
+        "of": 433
       }
     },
     "humanMessagesPerTicket": {
       "value": {
-        "p50": 6,
+        "p50": 2,
         "p90": 11,
-        "mean": 5.6,
-        "orchestration": 46,
+        "mean": 3.6,
+        "orchestration": 49,
         "sources": {
-          "transcripts": 65,
-          "records": 0
+          "transcripts": 85,
+          "records": 93
         },
         "perTicket": [
           {
@@ -3537,43 +5023,499 @@
           {
             "ticket": "#434",
             "messages": 2
+          },
+          {
+            "ticket": "PR #442",
+            "messages": 16
+          },
+          {
+            "ticket": "#404",
+            "messages": 10
+          },
+          {
+            "ticket": "#407",
+            "messages": 10
+          },
+          {
+            "ticket": "#408",
+            "messages": 10
+          },
+          {
+            "ticket": "#409",
+            "messages": 10
+          },
+          {
+            "ticket": "#410",
+            "messages": 10
+          },
+          {
+            "ticket": "#411",
+            "messages": 10
+          },
+          {
+            "ticket": "#412",
+            "messages": 10
+          },
+          {
+            "ticket": "#413",
+            "messages": 10
+          },
+          {
+            "ticket": "#414",
+            "messages": 10
+          },
+          {
+            "ticket": "#415",
+            "messages": 10
+          },
+          {
+            "ticket": "#416",
+            "messages": 10
+          },
+          {
+            "ticket": "#417",
+            "messages": 10
+          },
+          {
+            "ticket": "#418",
+            "messages": 10
+          },
+          {
+            "ticket": "#419",
+            "messages": 10
+          },
+          {
+            "ticket": "#420",
+            "messages": 10
+          },
+          {
+            "ticket": "#421",
+            "messages": 10
+          },
+          {
+            "ticket": "#481",
+            "messages": 0
+          },
+          {
+            "ticket": "#465",
+            "messages": 0
+          },
+          {
+            "ticket": "#466",
+            "messages": 0
+          },
+          {
+            "ticket": "#470",
+            "messages": 0
+          },
+          {
+            "ticket": "#477",
+            "messages": 0
+          },
+          {
+            "ticket": "#480",
+            "messages": 0
+          },
+          {
+            "ticket": "#467",
+            "messages": 0
+          },
+          {
+            "ticket": "#468",
+            "messages": 0
+          },
+          {
+            "ticket": "#469",
+            "messages": 0
+          },
+          {
+            "ticket": "#471",
+            "messages": 0
+          },
+          {
+            "ticket": "#474",
+            "messages": 0
+          },
+          {
+            "ticket": "#475",
+            "messages": 0
+          },
+          {
+            "ticket": "#476",
+            "messages": 0
+          },
+          {
+            "ticket": "#482",
+            "messages": 0
+          },
+          {
+            "ticket": "#473",
+            "messages": 0
+          },
+          {
+            "ticket": "PR #449",
+            "messages": 1
+          },
+          {
+            "ticket": "#444",
+            "messages": 0
+          },
+          {
+            "ticket": "#446",
+            "messages": 0
+          },
+          {
+            "ticket": "#447",
+            "messages": 0
+          },
+          {
+            "ticket": "#456",
+            "messages": 3
+          },
+          {
+            "ticket": "#457",
+            "messages": 3
+          },
+          {
+            "ticket": "#458",
+            "messages": 3
+          },
+          {
+            "ticket": "#459",
+            "messages": 3
+          },
+          {
+            "ticket": "#460",
+            "messages": 3
+          },
+          {
+            "ticket": "#461",
+            "messages": 3
+          },
+          {
+            "ticket": "#462",
+            "messages": 3
+          },
+          {
+            "ticket": "#463",
+            "messages": 3
+          },
+          {
+            "ticket": "#464",
+            "messages": 3
+          },
+          {
+            "ticket": "#450",
+            "messages": 0
+          },
+          {
+            "ticket": "#451",
+            "messages": 0
+          },
+          {
+            "ticket": "#452",
+            "messages": 0
+          },
+          {
+            "ticket": "#453",
+            "messages": 0
+          },
+          {
+            "ticket": "#454",
+            "messages": 0
+          },
+          {
+            "ticket": "#472",
+            "messages": 0
+          },
+          {
+            "ticket": "PR #542",
+            "messages": 21
+          },
+          {
+            "ticket": "#497",
+            "messages": 4
+          },
+          {
+            "ticket": "#517",
+            "messages": 4
+          },
+          {
+            "ticket": "#518",
+            "messages": 4
+          },
+          {
+            "ticket": "#519",
+            "messages": 4
+          },
+          {
+            "ticket": "#530",
+            "messages": 0
+          },
+          {
+            "ticket": "#531",
+            "messages": 0
+          },
+          {
+            "ticket": "#532",
+            "messages": 0
+          },
+          {
+            "ticket": "#533",
+            "messages": 0
+          },
+          {
+            "ticket": "#534",
+            "messages": 0
+          },
+          {
+            "ticket": "#535",
+            "messages": 0
+          },
+          {
+            "ticket": "#536",
+            "messages": 0
+          },
+          {
+            "ticket": "#537",
+            "messages": 0
+          },
+          {
+            "ticket": "#538",
+            "messages": 0
+          },
+          {
+            "ticket": "#539",
+            "messages": 0
+          },
+          {
+            "ticket": "PR #556",
+            "messages": 0
+          },
+          {
+            "ticket": "#558",
+            "messages": 1
+          },
+          {
+            "ticket": "#565",
+            "messages": 1
+          },
+          {
+            "ticket": "#566",
+            "messages": 1
+          },
+          {
+            "ticket": "#567",
+            "messages": 1
+          },
+          {
+            "ticket": "#559",
+            "messages": 0
+          },
+          {
+            "ticket": "#568",
+            "messages": 0
+          },
+          {
+            "ticket": "#569",
+            "messages": 0
+          },
+          {
+            "ticket": "#570",
+            "messages": 0
+          },
+          {
+            "ticket": "#562",
+            "messages": 0
+          },
+          {
+            "ticket": "#578",
+            "messages": 0
+          },
+          {
+            "ticket": "#579",
+            "messages": 0
+          },
+          {
+            "ticket": "#561",
+            "messages": 0
+          },
+          {
+            "ticket": "#574",
+            "messages": 0
+          },
+          {
+            "ticket": "#575",
+            "messages": 0
+          },
+          {
+            "ticket": "#576",
+            "messages": 0
+          },
+          {
+            "ticket": "#577",
+            "messages": 0
+          },
+          {
+            "ticket": "#560",
+            "messages": 0
+          },
+          {
+            "ticket": "#571",
+            "messages": 0
+          },
+          {
+            "ticket": "#572",
+            "messages": 0
+          },
+          {
+            "ticket": "#573",
+            "messages": 0
+          },
+          {
+            "ticket": "#563",
+            "messages": 0
+          },
+          {
+            "ticket": "#580",
+            "messages": 0
+          },
+          {
+            "ticket": "#581",
+            "messages": 0
+          },
+          {
+            "ticket": "#582",
+            "messages": 0
+          },
+          {
+            "ticket": "#583",
+            "messages": 0
+          },
+          {
+            "ticket": "#584",
+            "messages": 0
+          },
+          {
+            "ticket": "PR #598",
+            "messages": 10
+          },
+          {
+            "ticket": "#487",
+            "messages": 1
+          },
+          {
+            "ticket": "#494",
+            "messages": 1
+          },
+          {
+            "ticket": "#495",
+            "messages": 1
+          },
+          {
+            "ticket": "#499",
+            "messages": 1
+          },
+          {
+            "ticket": "#500",
+            "messages": 1
+          },
+          {
+            "ticket": "#501",
+            "messages": 1
+          },
+          {
+            "ticket": "#502",
+            "messages": 1
+          },
+          {
+            "ticket": "#503",
+            "messages": 1
+          },
+          {
+            "ticket": "#504",
+            "messages": 1
+          },
+          {
+            "ticket": "#505",
+            "messages": 1
+          },
+          {
+            "ticket": "#596",
+            "messages": 1
+          },
+          {
+            "ticket": "#607",
+            "messages": 1
+          },
+          {
+            "ticket": "#602",
+            "messages": 3
+          },
+          {
+            "ticket": "#604",
+            "messages": 1
+          },
+          {
+            "ticket": "#564",
+            "messages": 1
+          },
+          {
+            "ticket": "#585",
+            "messages": 1
+          },
+          {
+            "ticket": "#605",
+            "messages": 1
+          },
+          {
+            "ticket": "#606",
+            "messages": 1
+          },
+          {
+            "ticket": "#603",
+            "messages": 3
           }
         ]
       },
       "coverage": {
-        "tickets": 65,
-        "of": 317
+        "tickets": 178,
+        "of": 433
       }
     },
     "orchestrationTime": {
       "value": {
-        "hours": 6.7,
-        "sessions": 16,
-        "subAgents": 8,
-        "humanMessages": 46
+        "hours": 9.1,
+        "sessions": 24,
+        "subAgents": 154,
+        "humanMessages": 49
       },
       "coverage": {
-        "tickets": 65,
-        "of": 317
+        "tickets": 178,
+        "of": 433
       }
     },
     "subAgents": {
       "value": {
-        "total": 134,
-        "p50": 24,
-        "p90": 36,
+        "total": 394,
+        "p50": 10,
+        "p90": 32,
         "models": [
           {
+            "model": "unknown",
+            "subAgents": 207
+          },
+          {
             "model": "claude-opus-5-5",
-            "subAgents": 64
+            "subAgents": 95
           },
           {
             "model": "claude-sonnet-5-5",
-            "subAgents": 37
+            "subAgents": 58
           },
           {
             "model": "claude-haiku-5-5",
-            "subAgents": 33
+            "subAgents": 34
           }
         ],
         "perTicket": [
@@ -4490,51 +6432,1188 @@
                 "subAgents": 8
               }
             ]
+          },
+          {
+            "ticket": "PR #442",
+            "subAgents": 30,
+            "models": [
+              {
+                "model": "claude-sonnet-5-5",
+                "subAgents": 17
+              },
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "#404",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#407",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#408",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#409",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#410",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#411",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#412",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#413",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#414",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#415",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#416",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#417",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#418",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#419",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#420",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#421",
+            "subAgents": 7,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 7
+              }
+            ]
+          },
+          {
+            "ticket": "#481",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#465",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#466",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#470",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#477",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#480",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#467",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#468",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#469",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#471",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#474",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#475",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#476",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#482",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#473",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "PR #449",
+            "subAgents": 6,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 6
+              }
+            ]
+          },
+          {
+            "ticket": "#444",
+            "subAgents": 6,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 6
+              }
+            ]
+          },
+          {
+            "ticket": "#446",
+            "subAgents": 6,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 6
+              }
+            ]
+          },
+          {
+            "ticket": "#447",
+            "subAgents": 6,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 6
+              }
+            ]
+          },
+          {
+            "ticket": "#456",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#457",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#458",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#459",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#460",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#461",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#462",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#463",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#464",
+            "subAgents": 28,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 28
+              }
+            ]
+          },
+          {
+            "ticket": "#450",
+            "subAgents": 13,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "#451",
+            "subAgents": 13,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "#452",
+            "subAgents": 13,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "#453",
+            "subAgents": 13,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "#454",
+            "subAgents": 13,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "#472",
+            "subAgents": 13,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "PR #542",
+            "subAgents": 4,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 3
+              },
+              {
+                "model": "claude-haiku-5-5",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#497",
+            "subAgents": 32,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 32
+              }
+            ]
+          },
+          {
+            "ticket": "#517",
+            "subAgents": 32,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 32
+              }
+            ]
+          },
+          {
+            "ticket": "#518",
+            "subAgents": 32,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 32
+              }
+            ]
+          },
+          {
+            "ticket": "#519",
+            "subAgents": 32,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 32
+              }
+            ]
+          },
+          {
+            "ticket": "#530",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#531",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#532",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#533",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#534",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#535",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#536",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#537",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#538",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "#539",
+            "subAgents": 19,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 19
+              }
+            ]
+          },
+          {
+            "ticket": "PR #556",
+            "subAgents": 0,
+            "models": []
+          },
+          {
+            "ticket": "#558",
+            "subAgents": 15,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 15
+              }
+            ]
+          },
+          {
+            "ticket": "#565",
+            "subAgents": 15,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 15
+              }
+            ]
+          },
+          {
+            "ticket": "#566",
+            "subAgents": 15,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 15
+              }
+            ]
+          },
+          {
+            "ticket": "#567",
+            "subAgents": 15,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 15
+              }
+            ]
+          },
+          {
+            "ticket": "#559",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#568",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#569",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#570",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#562",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#578",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#579",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#561",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#574",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#575",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#576",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#577",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#560",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#571",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#572",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#573",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#563",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#580",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#581",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#582",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#583",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "#584",
+            "subAgents": 1,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 1
+              }
+            ]
+          },
+          {
+            "ticket": "PR #598",
+            "subAgents": 12,
+            "models": [
+              {
+                "model": "claude-opus-5-5",
+                "subAgents": 8
+              },
+              {
+                "model": "claude-sonnet-5-5",
+                "subAgents": 4
+              }
+            ]
+          },
+          {
+            "ticket": "#487",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#494",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#495",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#499",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#500",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#501",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#502",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#503",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#504",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#505",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#596",
+            "subAgents": 13,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "#607",
+            "subAgents": 13,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 13
+              }
+            ]
+          },
+          {
+            "ticket": "#602",
+            "subAgents": 42,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 42
+              }
+            ]
+          },
+          {
+            "ticket": "#604",
+            "subAgents": 2,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 2
+              }
+            ]
+          },
+          {
+            "ticket": "#564",
+            "subAgents": 5,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 5
+              }
+            ]
+          },
+          {
+            "ticket": "#585",
+            "subAgents": 5,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 5
+              }
+            ]
+          },
+          {
+            "ticket": "#605",
+            "subAgents": 10,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 10
+              }
+            ]
+          },
+          {
+            "ticket": "#606",
+            "subAgents": 3,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 3
+              }
+            ]
+          },
+          {
+            "ticket": "#603",
+            "subAgents": 42,
+            "models": [
+              {
+                "model": "unknown",
+                "subAgents": 42
+              }
+            ]
           }
         ]
       },
       "coverage": {
-        "tickets": 65,
-        "of": 317
+        "tickets": 178,
+        "of": 433
       }
     },
     "apiEquivalentCost": {
       "value": {
         "priceTable": "2026-11-09",
-        "apiEquivalentUsd": 285.9762,
+        "apiEquivalentUsd": 390.9763,
         "unpricedModels": [],
         "perTicketUsd": {
-          "p50": 31.4875,
+          "p50": 34.2339,
           "p90": 47.7027
         },
         "byModel": [
           {
             "model": "claude-haiku-5-5",
-            "input": 1088,
-            "output": 186284,
-            "cacheCreation": 3081514,
-            "cacheRead": 37873049,
-            "apiEquivalentUsd": 1.6225
+            "input": 1102,
+            "output": 198161,
+            "cacheCreation": 3279541,
+            "cacheRead": 38749362,
+            "apiEquivalentUsd": 1.7716
           },
           {
             "model": "claude-opus-5-5",
-            "input": 9220,
-            "output": 1718549,
-            "cacheCreation": 18985860,
-            "cacheRead": 566881551,
-            "apiEquivalentUsd": 256.0678
+            "input": 12896,
+            "output": 2790277,
+            "cacheCreation": 24181059,
+            "cacheRead": 793729184,
+            "apiEquivalentUsd": 357.2132
           },
           {
             "model": "claude-sonnet-5-5",
-            "input": 2106,
-            "output": 319339,
-            "cacheCreation": 6508711,
-            "cacheRead": 88165540,
-            "apiEquivalentUsd": 28.2859
+            "input": 2368,
+            "output": 397853,
+            "cacheCreation": 7514061,
+            "cacheRead": 92230733,
+            "apiEquivalentUsd": 31.9915
           }
         ],
         "orchestration": {
-          "apiEquivalentUsd": 37.5203,
+          "apiEquivalentUsd": 25.7387,
           "byModel": [
             {
               "model": "claude-haiku-5-5",
@@ -4546,19 +7625,19 @@
             },
             {
               "model": "claude-opus-5-5",
-              "input": 1340,
-              "output": 416146,
-              "cacheCreation": 1891043,
-              "cacheRead": 69706093,
-              "apiEquivalentUsd": 36.1267
+              "input": 896,
+              "output": 272421,
+              "cacheCreation": 1612962,
+              "cacheRead": 34605257,
+              "apiEquivalentUsd": 23.5056
             },
             {
               "model": "claude-sonnet-5-5",
-              "input": 90,
-              "output": 39699,
-              "cacheCreation": 243951,
-              "cacheRead": 3730595,
-              "apiEquivalentUsd": 1.3801
+              "input": 132,
+              "output": 49697,
+              "cacheCreation": 522558,
+              "cacheRead": 4159947,
+              "apiEquivalentUsd": 2.2196
             }
           ]
         },
@@ -6120,18 +9199,322 @@
                 "apiEquivalentUsd": 8.2998
               }
             ]
+          },
+          {
+            "ticket": "PR #442",
+            "apiEquivalentUsd": 25.3553,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 896,
+                "output": 248234,
+                "cacheCreation": 1762813,
+                "cacheRead": 29004574,
+                "apiEquivalentUsd": 21.9748
+              },
+              {
+                "model": "claude-sonnet-5-5",
+                "input": 240,
+                "output": 73209,
+                "cacheCreation": 901385,
+                "cacheRead": 3944445,
+                "apiEquivalentUsd": 3.3805
+              }
+            ]
+          },
+          {
+            "ticket": "#404",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#407",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#408",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#409",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#410",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#411",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#412",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#413",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#414",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#415",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#416",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#417",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#418",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#419",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#420",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "#421",
+            "apiEquivalentUsd": 44.8917,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 1616,
+                "output": 480706,
+                "cacheCreation": 1984526,
+                "cacheRead": 110116825,
+                "apiEquivalentUsd": 44.8917
+              }
+            ]
+          },
+          {
+            "ticket": "PR #542",
+            "apiEquivalentUsd": 14.2819,
+            "byModel": [
+              {
+                "model": "claude-haiku-5-5",
+                "input": 14,
+                "output": 11877,
+                "cacheCreation": 198027,
+                "cacheRead": 876313,
+                "apiEquivalentUsd": 0.1491
+              },
+              {
+                "model": "claude-opus-5-5",
+                "input": 494,
+                "output": 192985,
+                "cacheCreation": 683203,
+                "cacheRead": 28826814,
+                "apiEquivalentUsd": 14.1328
+              }
+            ]
+          },
+          {
+            "ticket": "PR #556",
+            "apiEquivalentUsd": 0.8548,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 26,
+                "output": 6191,
+                "cacheCreation": 67017,
+                "cacheRead": 973640,
+                "apiEquivalentUsd": 0.8548
+              }
+            ]
+          },
+          {
+            "ticket": "PR #598",
+            "apiEquivalentUsd": 19.6164,
+            "byModel": [
+              {
+                "model": "claude-opus-5-5",
+                "input": 644,
+                "output": 143612,
+                "cacheCreation": 697640,
+                "cacheRead": 57925780,
+                "apiEquivalentUsd": 19.2913
+              },
+              {
+                "model": "claude-sonnet-5-5",
+                "input": 22,
+                "output": 5305,
+                "cacheCreation": 103965,
+                "cacheRead": 120748,
+                "apiEquivalentUsd": 0.3251
+              }
+            ]
           }
         ]
       },
       "coverage": {
-        "tickets": 65,
-        "of": 317
+        "tickets": 85,
+        "of": 433
       }
     },
     "autonomy": {
       "value": {
-        "full": 7,
-        "assisted": 309,
+        "full": 45,
+        "assisted": 387,
         "manual": 1,
         "overridden": 0,
         "perTicket": [
@@ -8036,19 +11419,715 @@
             "level": "assisted",
             "computed": "assisted",
             "overridden": false
+          },
+          {
+            "ticket": "PR #442",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#404",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#407",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#408",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#409",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#410",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#411",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#412",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#413",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#414",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#415",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#416",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#417",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#418",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#419",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#420",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#421",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "PR #405",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#481",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#465",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#466",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#470",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#477",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#480",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#467",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#468",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#469",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#471",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#474",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#475",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#476",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#482",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#473",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "PR #449",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#444",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#446",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#447",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#456",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#457",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#458",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#459",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#460",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#461",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#462",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#463",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#464",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#450",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#451",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#452",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#453",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#454",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#472",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "PR #542",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "PR #552",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#497",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#517",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#518",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#519",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "PR #554",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#530",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#531",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#532",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#533",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#534",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#535",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#536",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#537",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#538",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#539",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "PR #556",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#558",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#565",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#566",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#567",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#559",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#568",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#569",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#570",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#562",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#578",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#579",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#561",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#574",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#575",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#576",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#577",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#560",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#571",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#572",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#573",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#563",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#580",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#581",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#582",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#583",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#584",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "PR #598",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#487",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#494",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#495",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#499",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#500",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#501",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#502",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#503",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#504",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#505",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#596",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#607",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#602",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#604",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#564",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#585",
+            "level": "full",
+            "computed": "full",
+            "overridden": false
+          },
+          {
+            "ticket": "#605",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#606",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
+          },
+          {
+            "ticket": "#603",
+            "level": "assisted",
+            "computed": "assisted",
+            "overridden": false
           }
         ]
       },
       "coverage": {
-        "tickets": 317,
-        "of": 317
+        "tickets": 433,
+        "of": 433
       }
     },
     "testRatio": {
       "value": {
-        "testLinesAdded": 21435,
-        "productionLinesAdded": 71229,
-        "ratio": 0.3,
+        "testLinesAdded": 31388,
+        "productionLinesAdded": 79802,
+        "ratio": 0.39,
         "tickets": [
           {
             "ticket": "PR #1",
@@ -9414,20 +13493,470 @@
             "ticket": "#434",
             "testLinesAdded": 2103,
             "productionLinesAdded": 1913
+          },
+          {
+            "ticket": "PR #442",
+            "testLinesAdded": 0,
+            "productionLinesAdded": 1
+          },
+          {
+            "ticket": "PR #405",
+            "testLinesAdded": 0,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#481",
+            "testLinesAdded": 35,
+            "productionLinesAdded": 15
+          },
+          {
+            "ticket": "#465",
+            "testLinesAdded": 56,
+            "productionLinesAdded": 100
+          },
+          {
+            "ticket": "#466",
+            "testLinesAdded": 56,
+            "productionLinesAdded": 100
+          },
+          {
+            "ticket": "#470",
+            "testLinesAdded": 56,
+            "productionLinesAdded": 100
+          },
+          {
+            "ticket": "#477",
+            "testLinesAdded": 56,
+            "productionLinesAdded": 100
+          },
+          {
+            "ticket": "#480",
+            "testLinesAdded": 16,
+            "productionLinesAdded": 55
+          },
+          {
+            "ticket": "#467",
+            "testLinesAdded": 15,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#468",
+            "testLinesAdded": 15,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#469",
+            "testLinesAdded": 15,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#471",
+            "testLinesAdded": 15,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#474",
+            "testLinesAdded": 15,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#475",
+            "testLinesAdded": 15,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#476",
+            "testLinesAdded": 15,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#482",
+            "testLinesAdded": 15,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#473",
+            "testLinesAdded": 43,
+            "productionLinesAdded": 28
+          },
+          {
+            "ticket": "PR #449",
+            "testLinesAdded": 108,
+            "productionLinesAdded": 140
+          },
+          {
+            "ticket": "#444",
+            "testLinesAdded": 96,
+            "productionLinesAdded": 15
+          },
+          {
+            "ticket": "#446",
+            "testLinesAdded": 96,
+            "productionLinesAdded": 15
+          },
+          {
+            "ticket": "#447",
+            "testLinesAdded": 96,
+            "productionLinesAdded": 15
+          },
+          {
+            "ticket": "#456",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#457",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#458",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#459",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#460",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#461",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#462",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#463",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#464",
+            "testLinesAdded": 1376,
+            "productionLinesAdded": 1622
+          },
+          {
+            "ticket": "#450",
+            "testLinesAdded": 949,
+            "productionLinesAdded": 434
+          },
+          {
+            "ticket": "#451",
+            "testLinesAdded": 949,
+            "productionLinesAdded": 434
+          },
+          {
+            "ticket": "#452",
+            "testLinesAdded": 949,
+            "productionLinesAdded": 434
+          },
+          {
+            "ticket": "#453",
+            "testLinesAdded": 949,
+            "productionLinesAdded": 434
+          },
+          {
+            "ticket": "#454",
+            "testLinesAdded": 949,
+            "productionLinesAdded": 434
+          },
+          {
+            "ticket": "#472",
+            "testLinesAdded": 949,
+            "productionLinesAdded": 434
+          },
+          {
+            "ticket": "PR #542",
+            "testLinesAdded": 0,
+            "productionLinesAdded": 133
+          },
+          {
+            "ticket": "PR #552",
+            "testLinesAdded": 0,
+            "productionLinesAdded": 13
+          },
+          {
+            "ticket": "#497",
+            "testLinesAdded": 825,
+            "productionLinesAdded": 605
+          },
+          {
+            "ticket": "#517",
+            "testLinesAdded": 825,
+            "productionLinesAdded": 605
+          },
+          {
+            "ticket": "#518",
+            "testLinesAdded": 825,
+            "productionLinesAdded": 605
+          },
+          {
+            "ticket": "#519",
+            "testLinesAdded": 825,
+            "productionLinesAdded": 605
+          },
+          {
+            "ticket": "PR #554",
+            "testLinesAdded": 0,
+            "productionLinesAdded": 63
+          },
+          {
+            "ticket": "#530",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#531",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#532",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#533",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#534",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#535",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#536",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#537",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#538",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "#539",
+            "testLinesAdded": 2082,
+            "productionLinesAdded": 1857
+          },
+          {
+            "ticket": "PR #556",
+            "testLinesAdded": 0,
+            "productionLinesAdded": 63
+          },
+          {
+            "ticket": "#558",
+            "testLinesAdded": 228,
+            "productionLinesAdded": 187
+          },
+          {
+            "ticket": "#565",
+            "testLinesAdded": 228,
+            "productionLinesAdded": 187
+          },
+          {
+            "ticket": "#566",
+            "testLinesAdded": 228,
+            "productionLinesAdded": 187
+          },
+          {
+            "ticket": "#567",
+            "testLinesAdded": 228,
+            "productionLinesAdded": 187
+          },
+          {
+            "ticket": "#559",
+            "testLinesAdded": 59,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#568",
+            "testLinesAdded": 59,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#569",
+            "testLinesAdded": 59,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#570",
+            "testLinesAdded": 59,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#562",
+            "testLinesAdded": 110,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#578",
+            "testLinesAdded": 110,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#579",
+            "testLinesAdded": 110,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#561",
+            "testLinesAdded": 353,
+            "productionLinesAdded": 200
+          },
+          {
+            "ticket": "#574",
+            "testLinesAdded": 353,
+            "productionLinesAdded": 200
+          },
+          {
+            "ticket": "#575",
+            "testLinesAdded": 353,
+            "productionLinesAdded": 200
+          },
+          {
+            "ticket": "#576",
+            "testLinesAdded": 353,
+            "productionLinesAdded": 200
+          },
+          {
+            "ticket": "#577",
+            "testLinesAdded": 353,
+            "productionLinesAdded": 200
+          },
+          {
+            "ticket": "#560",
+            "testLinesAdded": 195,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#571",
+            "testLinesAdded": 195,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#572",
+            "testLinesAdded": 195,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#573",
+            "testLinesAdded": 195,
+            "productionLinesAdded": 0
+          },
+          {
+            "ticket": "#563",
+            "testLinesAdded": 439,
+            "productionLinesAdded": 4
+          },
+          {
+            "ticket": "#580",
+            "testLinesAdded": 439,
+            "productionLinesAdded": 4
+          },
+          {
+            "ticket": "#581",
+            "testLinesAdded": 439,
+            "productionLinesAdded": 4
+          },
+          {
+            "ticket": "#582",
+            "testLinesAdded": 439,
+            "productionLinesAdded": 4
+          },
+          {
+            "ticket": "#583",
+            "testLinesAdded": 439,
+            "productionLinesAdded": 4
+          },
+          {
+            "ticket": "#584",
+            "testLinesAdded": 439,
+            "productionLinesAdded": 4
+          },
+          {
+            "ticket": "PR #598",
+            "testLinesAdded": 55,
+            "productionLinesAdded": 4
+          },
+          {
+            "ticket": "#596",
+            "testLinesAdded": 260,
+            "productionLinesAdded": 313
+          },
+          {
+            "ticket": "#607",
+            "testLinesAdded": 260,
+            "productionLinesAdded": 313
+          },
+          {
+            "ticket": "#602",
+            "testLinesAdded": 258,
+            "productionLinesAdded": 182
+          },
+          {
+            "ticket": "#604",
+            "testLinesAdded": 492,
+            "productionLinesAdded": 558
+          },
+          {
+            "ticket": "#564",
+            "testLinesAdded": 143,
+            "productionLinesAdded": 150
+          },
+          {
+            "ticket": "#585",
+            "testLinesAdded": 143,
+            "productionLinesAdded": 150
+          },
+          {
+            "ticket": "#605",
+            "testLinesAdded": 706,
+            "productionLinesAdded": 779
+          },
+          {
+            "ticket": "#606",
+            "testLinesAdded": 596,
+            "productionLinesAdded": 663
+          },
+          {
+            "ticket": "#603",
+            "testLinesAdded": 458,
+            "productionLinesAdded": 389
           }
         ]
       },
       "coverage": {
-        "tickets": 273,
-        "of": 317
+        "tickets": 363,
+        "of": 433
       }
     },
     "netLinesRemoved": {
       "value": {
-        "linesAdded": 141192,
-        "linesDeleted": 34150,
-        "netLinesRemoved": -107042,
-        "ticketsNetRemoving": 14,
+        "linesAdded": 174654,
+        "linesDeleted": 39677,
+        "netLinesRemoved": -134977,
+        "ticketsNetRemoving": 31,
         "tickets": [
           {
             "ticket": "PR #1",
@@ -11013,17 +15542,597 @@
             "ticket": "#434",
             "linesAdded": 4202,
             "linesDeleted": 263
+          },
+          {
+            "ticket": "PR #442",
+            "linesAdded": 1,
+            "linesDeleted": 1
+          },
+          {
+            "ticket": "#404",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#407",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#408",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#409",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#410",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#411",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#412",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#413",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#414",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#415",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#416",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#417",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#418",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#419",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#420",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "#421",
+            "linesAdded": 8290,
+            "linesDeleted": 309
+          },
+          {
+            "ticket": "PR #405",
+            "linesAdded": 133,
+            "linesDeleted": 6
+          },
+          {
+            "ticket": "#481",
+            "linesAdded": 50,
+            "linesDeleted": 6
+          },
+          {
+            "ticket": "#465",
+            "linesAdded": 158,
+            "linesDeleted": 40
+          },
+          {
+            "ticket": "#466",
+            "linesAdded": 158,
+            "linesDeleted": 40
+          },
+          {
+            "ticket": "#470",
+            "linesAdded": 158,
+            "linesDeleted": 40
+          },
+          {
+            "ticket": "#477",
+            "linesAdded": 158,
+            "linesDeleted": 40
+          },
+          {
+            "ticket": "#480",
+            "linesAdded": 91,
+            "linesDeleted": 63
+          },
+          {
+            "ticket": "#467",
+            "linesAdded": 29,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#468",
+            "linesAdded": 29,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#469",
+            "linesAdded": 29,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#471",
+            "linesAdded": 29,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#474",
+            "linesAdded": 29,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#475",
+            "linesAdded": 29,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#476",
+            "linesAdded": 29,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#482",
+            "linesAdded": 29,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#473",
+            "linesAdded": 73,
+            "linesDeleted": 0
+          },
+          {
+            "ticket": "PR #449",
+            "linesAdded": 258,
+            "linesDeleted": 65
+          },
+          {
+            "ticket": "#444",
+            "linesAdded": 115,
+            "linesDeleted": 9
+          },
+          {
+            "ticket": "#446",
+            "linesAdded": 115,
+            "linesDeleted": 9
+          },
+          {
+            "ticket": "#447",
+            "linesAdded": 115,
+            "linesDeleted": 9
+          },
+          {
+            "ticket": "#456",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#457",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#458",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#459",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#460",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#461",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#462",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#463",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#464",
+            "linesAdded": 3156,
+            "linesDeleted": 219
+          },
+          {
+            "ticket": "#450",
+            "linesAdded": 1440,
+            "linesDeleted": 226
+          },
+          {
+            "ticket": "#451",
+            "linesAdded": 1440,
+            "linesDeleted": 226
+          },
+          {
+            "ticket": "#452",
+            "linesAdded": 1440,
+            "linesDeleted": 226
+          },
+          {
+            "ticket": "#453",
+            "linesAdded": 1440,
+            "linesDeleted": 226
+          },
+          {
+            "ticket": "#454",
+            "linesAdded": 1440,
+            "linesDeleted": 226
+          },
+          {
+            "ticket": "#472",
+            "linesAdded": 1440,
+            "linesDeleted": 226
+          },
+          {
+            "ticket": "PR #542",
+            "linesAdded": 228,
+            "linesDeleted": 12
+          },
+          {
+            "ticket": "PR #552",
+            "linesAdded": 13,
+            "linesDeleted": 3
+          },
+          {
+            "ticket": "#497",
+            "linesAdded": 1512,
+            "linesDeleted": 60
+          },
+          {
+            "ticket": "#517",
+            "linesAdded": 1512,
+            "linesDeleted": 60
+          },
+          {
+            "ticket": "#518",
+            "linesAdded": 1512,
+            "linesDeleted": 60
+          },
+          {
+            "ticket": "#519",
+            "linesAdded": 1512,
+            "linesDeleted": 60
+          },
+          {
+            "ticket": "PR #554",
+            "linesAdded": 84,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#530",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#531",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#532",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#533",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#534",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#535",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#536",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#537",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#538",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "#539",
+            "linesAdded": 4088,
+            "linesDeleted": 1347
+          },
+          {
+            "ticket": "PR #556",
+            "linesAdded": 90,
+            "linesDeleted": 2
+          },
+          {
+            "ticket": "#558",
+            "linesAdded": 493,
+            "linesDeleted": 169
+          },
+          {
+            "ticket": "#565",
+            "linesAdded": 493,
+            "linesDeleted": 169
+          },
+          {
+            "ticket": "#566",
+            "linesAdded": 493,
+            "linesDeleted": 169
+          },
+          {
+            "ticket": "#567",
+            "linesAdded": 493,
+            "linesDeleted": 169
+          },
+          {
+            "ticket": "#559",
+            "linesAdded": 59,
+            "linesDeleted": 365
+          },
+          {
+            "ticket": "#568",
+            "linesAdded": 59,
+            "linesDeleted": 365
+          },
+          {
+            "ticket": "#569",
+            "linesAdded": 59,
+            "linesDeleted": 365
+          },
+          {
+            "ticket": "#570",
+            "linesAdded": 59,
+            "linesDeleted": 365
+          },
+          {
+            "ticket": "#562",
+            "linesAdded": 110,
+            "linesDeleted": 281
+          },
+          {
+            "ticket": "#578",
+            "linesAdded": 110,
+            "linesDeleted": 281
+          },
+          {
+            "ticket": "#579",
+            "linesAdded": 110,
+            "linesDeleted": 281
+          },
+          {
+            "ticket": "#561",
+            "linesAdded": 658,
+            "linesDeleted": 456
+          },
+          {
+            "ticket": "#574",
+            "linesAdded": 658,
+            "linesDeleted": 456
+          },
+          {
+            "ticket": "#575",
+            "linesAdded": 658,
+            "linesDeleted": 456
+          },
+          {
+            "ticket": "#576",
+            "linesAdded": 658,
+            "linesDeleted": 456
+          },
+          {
+            "ticket": "#577",
+            "linesAdded": 658,
+            "linesDeleted": 456
+          },
+          {
+            "ticket": "#560",
+            "linesAdded": 195,
+            "linesDeleted": 454
+          },
+          {
+            "ticket": "#571",
+            "linesAdded": 195,
+            "linesDeleted": 454
+          },
+          {
+            "ticket": "#572",
+            "linesAdded": 195,
+            "linesDeleted": 454
+          },
+          {
+            "ticket": "#573",
+            "linesAdded": 195,
+            "linesDeleted": 454
+          },
+          {
+            "ticket": "#563",
+            "linesAdded": 455,
+            "linesDeleted": 795
+          },
+          {
+            "ticket": "#580",
+            "linesAdded": 455,
+            "linesDeleted": 795
+          },
+          {
+            "ticket": "#581",
+            "linesAdded": 455,
+            "linesDeleted": 795
+          },
+          {
+            "ticket": "#582",
+            "linesAdded": 455,
+            "linesDeleted": 795
+          },
+          {
+            "ticket": "#583",
+            "linesAdded": 455,
+            "linesDeleted": 795
+          },
+          {
+            "ticket": "#584",
+            "linesAdded": 455,
+            "linesDeleted": 795
+          },
+          {
+            "ticket": "PR #598",
+            "linesAdded": 59,
+            "linesDeleted": 6
+          },
+          {
+            "ticket": "#487",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#494",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#495",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#499",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#500",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#501",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#502",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#503",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#504",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#505",
+            "linesAdded": 5161,
+            "linesDeleted": 334
+          },
+          {
+            "ticket": "#596",
+            "linesAdded": 579,
+            "linesDeleted": 42
+          },
+          {
+            "ticket": "#607",
+            "linesAdded": 579,
+            "linesDeleted": 42
+          },
+          {
+            "ticket": "#602",
+            "linesAdded": 492,
+            "linesDeleted": 19
+          },
+          {
+            "ticket": "#604",
+            "linesAdded": 1165,
+            "linesDeleted": 22
+          },
+          {
+            "ticket": "#564",
+            "linesAdded": 297,
+            "linesDeleted": 37
+          },
+          {
+            "ticket": "#585",
+            "linesAdded": 297,
+            "linesDeleted": 37
+          },
+          {
+            "ticket": "#605",
+            "linesAdded": 1628,
+            "linesDeleted": 126
+          },
+          {
+            "ticket": "#606",
+            "linesAdded": 1381,
+            "linesDeleted": 22
+          },
+          {
+            "ticket": "#603",
+            "linesAdded": 921,
+            "linesDeleted": 27
           }
         ]
       },
       "coverage": {
-        "tickets": 317,
-        "of": 317
+        "tickets": 433,
+        "of": 433
       }
     },
     "size": {
       "value": {
-        "p50DiffLines": 1875,
+        "p50DiffLines": 1572,
         "p50FilesTouched": 33,
         "tickets": [
           {
@@ -12927,19 +18036,715 @@
             "diffLines": 4465,
             "filesTouched": 94,
             "subTickets": 0
+          },
+          {
+            "ticket": "PR #442",
+            "diffLines": 2,
+            "filesTouched": 1,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#404",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 15
+          },
+          {
+            "ticket": "#407",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#408",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#409",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#410",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#411",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#412",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#413",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#414",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#415",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#416",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#417",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#418",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#419",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#420",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#421",
+            "diffLines": 8599,
+            "filesTouched": 184,
+            "subTickets": 0
+          },
+          {
+            "ticket": "PR #405",
+            "diffLines": 139,
+            "filesTouched": 7,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#481",
+            "diffLines": 56,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#465",
+            "diffLines": 198,
+            "filesTouched": 9,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#466",
+            "diffLines": 198,
+            "filesTouched": 9,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#470",
+            "diffLines": 198,
+            "filesTouched": 9,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#477",
+            "diffLines": 198,
+            "filesTouched": 9,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#480",
+            "diffLines": 154,
+            "filesTouched": 21,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#467",
+            "diffLines": 31,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#468",
+            "diffLines": 31,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#469",
+            "diffLines": 31,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#471",
+            "diffLines": 31,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#474",
+            "diffLines": 31,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#475",
+            "diffLines": 31,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#476",
+            "diffLines": 31,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#482",
+            "diffLines": 31,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#473",
+            "diffLines": 73,
+            "filesTouched": 4,
+            "subTickets": 0
+          },
+          {
+            "ticket": "PR #449",
+            "diffLines": 323,
+            "filesTouched": 7,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#444",
+            "diffLines": 124,
+            "filesTouched": 11,
+            "subTickets": 2
+          },
+          {
+            "ticket": "#446",
+            "diffLines": 124,
+            "filesTouched": 11,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#447",
+            "diffLines": 124,
+            "filesTouched": 11,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#456",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 8
+          },
+          {
+            "ticket": "#457",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#458",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#459",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#460",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#461",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#462",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#463",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#464",
+            "diffLines": 3375,
+            "filesTouched": 69,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#450",
+            "diffLines": 1666,
+            "filesTouched": 49,
+            "subTickets": 4
+          },
+          {
+            "ticket": "#451",
+            "diffLines": 1666,
+            "filesTouched": 49,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#452",
+            "diffLines": 1666,
+            "filesTouched": 49,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#453",
+            "diffLines": 1666,
+            "filesTouched": 49,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#454",
+            "diffLines": 1666,
+            "filesTouched": 49,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#472",
+            "diffLines": 1666,
+            "filesTouched": 49,
+            "subTickets": 0
+          },
+          {
+            "ticket": "PR #542",
+            "diffLines": 240,
+            "filesTouched": 8,
+            "subTickets": 0
+          },
+          {
+            "ticket": "PR #552",
+            "diffLines": 16,
+            "filesTouched": 1,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#497",
+            "diffLines": 1572,
+            "filesTouched": 30,
+            "subTickets": 3
+          },
+          {
+            "ticket": "#517",
+            "diffLines": 1572,
+            "filesTouched": 30,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#518",
+            "diffLines": 1572,
+            "filesTouched": 30,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#519",
+            "diffLines": 1572,
+            "filesTouched": 30,
+            "subTickets": 0
+          },
+          {
+            "ticket": "PR #554",
+            "diffLines": 86,
+            "filesTouched": 2,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#530",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 9
+          },
+          {
+            "ticket": "#531",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#532",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#533",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#534",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#535",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#536",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#537",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#538",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#539",
+            "diffLines": 5435,
+            "filesTouched": 86,
+            "subTickets": 0
+          },
+          {
+            "ticket": "PR #556",
+            "diffLines": 92,
+            "filesTouched": 2,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#558",
+            "diffLines": 662,
+            "filesTouched": 38,
+            "subTickets": 3
+          },
+          {
+            "ticket": "#565",
+            "diffLines": 662,
+            "filesTouched": 38,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#566",
+            "diffLines": 662,
+            "filesTouched": 38,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#567",
+            "diffLines": 662,
+            "filesTouched": 38,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#559",
+            "diffLines": 424,
+            "filesTouched": 5,
+            "subTickets": 3
+          },
+          {
+            "ticket": "#568",
+            "diffLines": 424,
+            "filesTouched": 5,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#569",
+            "diffLines": 424,
+            "filesTouched": 5,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#570",
+            "diffLines": 424,
+            "filesTouched": 5,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#562",
+            "diffLines": 391,
+            "filesTouched": 9,
+            "subTickets": 2
+          },
+          {
+            "ticket": "#578",
+            "diffLines": 391,
+            "filesTouched": 9,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#579",
+            "diffLines": 391,
+            "filesTouched": 9,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#561",
+            "diffLines": 1114,
+            "filesTouched": 47,
+            "subTickets": 4
+          },
+          {
+            "ticket": "#574",
+            "diffLines": 1114,
+            "filesTouched": 47,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#575",
+            "diffLines": 1114,
+            "filesTouched": 47,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#576",
+            "diffLines": 1114,
+            "filesTouched": 47,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#577",
+            "diffLines": 1114,
+            "filesTouched": 47,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#560",
+            "diffLines": 649,
+            "filesTouched": 10,
+            "subTickets": 3
+          },
+          {
+            "ticket": "#571",
+            "diffLines": 649,
+            "filesTouched": 10,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#572",
+            "diffLines": 649,
+            "filesTouched": 10,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#573",
+            "diffLines": 649,
+            "filesTouched": 10,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#563",
+            "diffLines": 1250,
+            "filesTouched": 18,
+            "subTickets": 5
+          },
+          {
+            "ticket": "#580",
+            "diffLines": 1250,
+            "filesTouched": 18,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#581",
+            "diffLines": 1250,
+            "filesTouched": 18,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#582",
+            "diffLines": 1250,
+            "filesTouched": 18,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#583",
+            "diffLines": 1250,
+            "filesTouched": 18,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#584",
+            "diffLines": 1250,
+            "filesTouched": 18,
+            "subTickets": 0
+          },
+          {
+            "ticket": "PR #598",
+            "diffLines": 65,
+            "filesTouched": 8,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#487",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 9
+          },
+          {
+            "ticket": "#494",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#495",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#499",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#500",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#501",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#502",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#503",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#504",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#505",
+            "diffLines": 5495,
+            "filesTouched": 136,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#596",
+            "diffLines": 621,
+            "filesTouched": 11,
+            "subTickets": 1
+          },
+          {
+            "ticket": "#607",
+            "diffLines": 621,
+            "filesTouched": 11,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#602",
+            "diffLines": 511,
+            "filesTouched": 13,
+            "subTickets": 5
+          },
+          {
+            "ticket": "#604",
+            "diffLines": 1187,
+            "filesTouched": 27,
+            "subTickets": 6
+          },
+          {
+            "ticket": "#564",
+            "diffLines": 334,
+            "filesTouched": 7,
+            "subTickets": 1
+          },
+          {
+            "ticket": "#585",
+            "diffLines": 334,
+            "filesTouched": 7,
+            "subTickets": 0
+          },
+          {
+            "ticket": "#605",
+            "diffLines": 1754,
+            "filesTouched": 41,
+            "subTickets": 4
+          },
+          {
+            "ticket": "#606",
+            "diffLines": 1403,
+            "filesTouched": 30,
+            "subTickets": 3
+          },
+          {
+            "ticket": "#603",
+            "diffLines": 948,
+            "filesTouched": 13,
+            "subTickets": 5
           }
         ]
       },
       "coverage": {
-        "tickets": 317,
-        "of": 317
+        "tickets": 433,
+        "of": 433
       }
     },
     "estimateVsActual": {
       "value": "unknown",
       "coverage": {
         "tickets": 0,
-        "of": 317
+        "of": 433
       }
     }
   },
@@ -12959,7 +18764,7 @@
       },
       {
         "period": "2026-11",
-        "tickets": 27
+        "tickets": 143
       }
     ],
     "metrics": {
@@ -12986,10 +18791,10 @@
           }
         },
         {
-          "value": 2.85,
+          "value": 2.53,
           "coverage": {
-            "tickets": 24,
-            "of": 27
+            "tickets": 137,
+            "of": 143
           }
         }
       ],
@@ -13018,8 +18823,8 @@
         {
           "value": 0.01,
           "coverage": {
-            "tickets": 2,
-            "of": 27
+            "tickets": 4,
+            "of": 143
           }
         }
       ],
@@ -13046,10 +18851,10 @@
           }
         },
         {
-          "value": 114.8,
+          "value": 24,
           "coverage": {
-            "tickets": 25,
-            "of": 27
+            "tickets": 138,
+            "of": 143
           }
         }
       ],
@@ -13076,10 +18881,10 @@
           }
         },
         {
-          "value": 27,
+          "value": 143,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13106,10 +18911,10 @@
           }
         },
         {
-          "value": 100,
+          "value": 87.2,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13136,10 +18941,10 @@
           }
         },
         {
-          "value": 0,
+          "value": 0.64,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13166,10 +18971,10 @@
           }
         },
         {
-          "value": 76.9,
+          "value": 52.6,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13196,10 +19001,10 @@
           }
         },
         {
-          "value": "unknown",
+          "value": 80,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13228,8 +19033,8 @@
         {
           "value": 0,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13256,10 +19061,10 @@
           }
         },
         {
-          "value": 2,
+          "value": 1,
           "coverage": {
-            "tickets": 24,
-            "of": 27
+            "tickets": 137,
+            "of": 143
           }
         }
       ],
@@ -13286,10 +19091,10 @@
           }
         },
         {
-          "value": 5.6,
+          "value": 8.1,
           "coverage": {
-            "tickets": 24,
-            "of": 27
+            "tickets": 137,
+            "of": 143
           }
         }
       ],
@@ -13316,10 +19121,10 @@
           }
         },
         {
-          "value": 24,
+          "value": 10,
           "coverage": {
-            "tickets": 24,
-            "of": 27
+            "tickets": 137,
+            "of": 143
           }
         }
       ],
@@ -13346,10 +19151,10 @@
           }
         },
         {
-          "value": 31.4875,
+          "value": 44.8917,
           "coverage": {
-            "tickets": 24,
-            "of": 27
+            "tickets": 44,
+            "of": 143
           }
         }
       ],
@@ -13376,10 +19181,10 @@
           }
         },
         {
-          "value": 3.7,
+          "value": 27.3,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13406,10 +19211,10 @@
           }
         },
         {
-          "value": 0.96,
+          "value": 1.12,
           "coverage": {
-            "tickets": 16,
-            "of": 27
+            "tickets": 106,
+            "of": 143
           }
         }
       ],
@@ -13436,10 +19241,10 @@
           }
         },
         {
-          "value": -5636,
+          "value": -33571,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13466,10 +19271,10 @@
           }
         },
         {
-          "value": 4465,
+          "value": 1666,
           "coverage": {
-            "tickets": 27,
-            "of": 27
+            "tickets": 143,
+            "of": 143
           }
         }
       ],
@@ -13499,7 +19304,7 @@
           "value": "unknown",
           "coverage": {
             "tickets": 0,
-            "of": 27
+            "of": 143
           }
         }
       ]
@@ -13508,17 +19313,17 @@
   "byAutonomy": {
     "activeTime": {
       "full": {
-        "value": 0.63,
+        "value": 0.51,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 45,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 2.85,
+        "value": 2.76,
         "coverage": {
-          "tickets": 58,
-          "of": 309
+          "tickets": 133,
+          "of": 387
         }
       },
       "manual": {
@@ -13534,14 +19339,14 @@
         "value": "unknown",
         "coverage": {
           "tickets": 0,
-          "of": 7
+          "of": 45
         }
       },
       "assisted": {
         "value": 1.06,
         "coverage": {
-          "tickets": 184,
-          "of": 309
+          "tickets": 186,
+          "of": 387
         }
       },
       "manual": {
@@ -13554,17 +19359,17 @@
     },
     "leadTime": {
       "full": {
-        "value": 48.9,
+        "value": 3.6,
         "coverage": {
-          "tickets": 5,
-          "of": 7
+          "tickets": 43,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 10.4,
+        "value": 11.3,
         "coverage": {
-          "tickets": 246,
-          "of": 309
+          "tickets": 321,
+          "of": 387
         }
       },
       "manual": {
@@ -13577,17 +19382,17 @@
     },
     "throughput": {
       "full": {
-        "value": 7,
+        "value": 45,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 45,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 309,
+        "value": 387,
         "coverage": {
-          "tickets": 309,
-          "of": 309
+          "tickets": 387,
+          "of": 387
         }
       },
       "manual": {
@@ -13600,17 +19405,17 @@
     },
     "firstRunCiRate": {
       "full": {
-        "value": 100,
+        "value": 93.8,
         "coverage": {
-          "tickets": 6,
-          "of": 7
+          "tickets": 44,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 98.5,
+        "value": 94.1,
         "coverage": {
-          "tickets": 226,
-          "of": 309
+          "tickets": 304,
+          "of": 387
         }
       },
       "manual": {
@@ -13623,17 +19428,17 @@
     },
     "fixCycles": {
       "full": {
-        "value": 0,
+        "value": 0.13,
         "coverage": {
-          "tickets": 6,
-          "of": 7
+          "tickets": 44,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 0.06,
+        "value": 0.31,
         "coverage": {
-          "tickets": 227,
-          "of": 309
+          "tickets": 305,
+          "of": 387
         }
       },
       "manual": {
@@ -13648,15 +19453,15 @@
       "full": {
         "value": 0,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 45,
+          "of": 45
         }
       },
       "assisted": {
         "value": 0,
         "coverage": {
-          "tickets": 309,
-          "of": 309
+          "tickets": 387,
+          "of": 387
         }
       },
       "manual": {
@@ -13669,17 +19474,17 @@
     },
     "humanMessagesPerTicket": {
       "full": {
-        "value": 2,
+        "value": 0,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 45,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 6,
+        "value": 3,
         "coverage": {
-          "tickets": 58,
-          "of": 309
+          "tickets": 133,
+          "of": 387
         }
       },
       "manual": {
@@ -13692,17 +19497,17 @@
     },
     "subAgents": {
       "full": {
-        "value": 0,
+        "value": 1,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 45,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 24,
+        "value": 19,
         "coverage": {
-          "tickets": 58,
-          "of": 309
+          "tickets": 133,
+          "of": 387
         }
       },
       "manual": {
@@ -13715,17 +19520,17 @@
     },
     "apiEquivalentCost": {
       "full": {
-        "value": 6.7718,
+        "value": 4.4918,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 8,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 34.2339,
+        "value": 43.5239,
         "coverage": {
-          "tickets": 58,
-          "of": 309
+          "tickets": 77,
+          "of": 387
         }
       },
       "manual": {
@@ -13738,17 +19543,17 @@
     },
     "testRatio": {
       "full": {
-        "value": 0.65,
+        "value": 0.97,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 45,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 0.3,
+        "value": 0.38,
         "coverage": {
-          "tickets": 265,
-          "of": 309
+          "tickets": 317,
+          "of": 387
         }
       },
       "manual": {
@@ -13761,17 +19566,17 @@
     },
     "netLinesRemoved": {
       "full": {
-        "value": -1131,
+        "value": -3410,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 45,
+          "of": 45
         }
       },
       "assisted": {
-        "value": -105781,
+        "value": -131437,
         "coverage": {
-          "tickets": 309,
-          "of": 309
+          "tickets": 387,
+          "of": 387
         }
       },
       "manual": {
@@ -13784,17 +19589,17 @@
     },
     "size": {
       "full": {
-        "value": 1095,
+        "value": 424,
         "coverage": {
-          "tickets": 7,
-          "of": 7
+          "tickets": 45,
+          "of": 45
         }
       },
       "assisted": {
-        "value": 1875,
+        "value": 1879,
         "coverage": {
-          "tickets": 309,
-          "of": 309
+          "tickets": 387,
+          "of": 387
         }
       },
       "manual": {
@@ -13810,14 +19615,14 @@
         "value": "unknown",
         "coverage": {
           "tickets": 0,
-          "of": 7
+          "of": 45
         }
       },
       "assisted": {
         "value": "unknown",
         "coverage": {
           "tickets": 0,
-          "of": 309
+          "of": 387
         }
       },
       "manual": {
@@ -15732,25 +21537,721 @@
       "title": "Knowledge: listening Prompt",
       "url": "https://github.com/grimfeld/lifeline/issues/434",
       "doneAt": "2026-11-13T13:50:36.000Z"
+    },
+    {
+      "id": "PR #442",
+      "title": "Pin the agentic-metrics action to its v0.4.0 release",
+      "url": "https://github.com/grimfeld/lifeline/pull/442",
+      "doneAt": "2026-11-13T17:05:28.000Z"
+    },
+    {
+      "id": "#404",
+      "title": "Spec: People — the Contacts App, Person, Occasions, Seen",
+      "url": "https://github.com/grimfeld/lifeline/issues/404",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#407",
+      "title": "People 01: prefactor Reports to count from a source, not only Days",
+      "url": "https://github.com/grimfeld/lifeline/issues/407",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#408",
+      "title": "People 02: Person type, the Contacts App and the People Module",
+      "url": "https://github.com/grimfeld/lifeline/issues/408",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#409",
+      "title": "People 03: People home with Everyone",
+      "url": "https://github.com/grimfeld/lifeline/issues/409",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#410",
+      "title": "People 04: agent wall for a Person's Addresses and Contact details",
+      "url": "https://github.com/grimfeld/lifeline/issues/410",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#411",
+      "title": "People 05: Occasions on the time Surfaces",
+      "url": "https://github.com/grimfeld/lifeline/issues/411",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#412",
+      "title": "People 07: Ties between People",
+      "url": "https://github.com/grimfeld/lifeline/issues/412",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#413",
+      "title": "People 10: People field — an Event's With",
+      "url": "https://github.com/grimfeld/lifeline/issues/413",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#414",
+      "title": "People 11: People fields — Task For, Transaction For, Recommended by",
+      "url": "https://github.com/grimfeld/lifeline/issues/414",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#415",
+      "title": "People 15: turn a Library Author or Museum Artist into a Person",
+      "url": "https://github.com/grimfeld/lifeline/issues/415",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#416",
+      "title": "People 06: Upcoming Report",
+      "url": "https://github.com/grimfeld/lifeline/issues/416",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#417",
+      "title": "People 08: Contact details",
+      "url": "https://github.com/grimfeld/lifeline/issues/417",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#418",
+      "title": "People 09: Addresses and their Pins",
+      "url": "https://github.com/grimfeld/lifeline/issues/418",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#419",
+      "title": "People 12: Seen Reports",
+      "url": "https://github.com/grimfeld/lifeline/issues/419",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#420",
+      "title": "People 13: Drifting and Group by Relationship",
+      "url": "https://github.com/grimfeld/lifeline/issues/420",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "#421",
+      "title": "People 14: MCP People tools and Occasions in the agenda",
+      "url": "https://github.com/grimfeld/lifeline/issues/421",
+      "doneAt": "2026-11-14T07:16:27.000Z"
+    },
+    {
+      "id": "PR #405",
+      "title": "People: glossary and ADRs 0112–0114 (Person, Seen, the agent wall)",
+      "url": "https://github.com/grimfeld/lifeline/pull/405",
+      "doneAt": "2026-11-14T07:16:29.000Z"
+    },
+    {
+      "id": "#481",
+      "title": "MCP: every array in a tool's schema has a maximum",
+      "url": "https://github.com/grimfeld/lifeline/issues/481",
+      "doneAt": "2026-11-15T17:41:54.000Z"
+    },
+    {
+      "id": "#465",
+      "title": "e2e: the free-port probe calls every port busy on a machine whose IPv6 is EAFNOSUPPORT",
+      "url": "https://github.com/grimfeld/lifeline/issues/465",
+      "doneAt": "2026-11-15T17:41:54.000Z"
+    },
+    {
+      "id": "#466",
+      "title": "e2e README: say how to run Playwright on a cloud container's preinstalled Chromium",
+      "url": "https://github.com/grimfeld/lifeline/issues/466",
+      "doneAt": "2026-11-15T17:41:54.000Z"
+    },
+    {
+      "id": "#470",
+      "title": "worktree:new: finish when Chromium can't be installed, and take a --base branch",
+      "url": "https://github.com/grimfeld/lifeline/issues/470",
+      "doneAt": "2026-11-15T17:41:54.000Z"
+    },
+    {
+      "id": "#477",
+      "title": "CI e2e: report failures as annotations, so the log tail isn't clean-up noise",
+      "url": "https://github.com/grimfeld/lifeline/issues/477",
+      "doneAt": "2026-11-15T17:41:54.000Z"
+    },
+    {
+      "id": "#480",
+      "title": "screens.spec: fail a screen whose form control has no accessible name",
+      "url": "https://github.com/grimfeld/lifeline/issues/480",
+      "doneAt": "2026-11-15T17:41:54.000Z"
+    },
+    {
+      "id": "#467",
+      "title": "e2e README: the layout cases see only the e2e seed, not the Demo life",
+      "url": "https://github.com/grimfeld/lifeline/issues/467",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "#468",
+      "title": "CODING_STANDARDS § Forms: Field gives its control an id; pass one only when something outside addresses it",
+      "url": "https://github.com/grimfeld/lifeline/issues/468",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "#469",
+      "title": "issue-tracker.md: in a cloud session, use the GitHub MCP tools in place of gh",
+      "url": "https://github.com/grimfeld/lifeline/issues/469",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "#471",
+      "title": "CODING_STANDARDS: a new union member reaches every switch, guard and message; a result reads in its field's words",
+      "url": "https://github.com/grimfeld/lifeline/issues/471",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "#474",
+      "title": "e2e README: wait for what you read before evaluate / evaluateAll",
+      "url": "https://github.com/grimfeld/lifeline/issues/474",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "#475",
+      "title": "CLAUDE.md: run pnpm check in the foreground on a shared machine",
+      "url": "https://github.com/grimfeld/lifeline/issues/475",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "#476",
+      "title": "e2e README: wait on the exact accessible name of the element the test put there",
+      "url": "https://github.com/grimfeld/lifeline/issues/476",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "#482",
+      "title": "CLAUDE.md: an orchestrator merges a clean branch itself; a merger subagent is for conflicts",
+      "url": "https://github.com/grimfeld/lifeline/issues/482",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "#473",
+      "title": "Cloud sessions that commit in the main checkout get the pre-push email refusal",
+      "url": "https://github.com/grimfeld/lifeline/issues/473",
+      "doneAt": "2026-11-15T17:41:55.000Z"
+    },
+    {
+      "id": "PR #449",
+      "title": "People: a Person's timeline puts what is still to come above the Today line",
+      "url": "https://github.com/grimfeld/lifeline/pull/449",
+      "doneAt": "2026-11-15T18:19:43.000Z"
+    },
+    {
+      "id": "#444",
+      "title": "A People field is edited in its type's Peek: an Event's With, a Task's For",
+      "url": "https://github.com/grimfeld/lifeline/issues/444",
+      "doneAt": "2026-11-15T18:19:43.000Z"
+    },
+    {
+      "id": "#446",
+      "title": "An Event's Peek edits With",
+      "url": "https://github.com/grimfeld/lifeline/issues/446",
+      "doneAt": "2026-11-15T18:19:43.000Z"
+    },
+    {
+      "id": "#447",
+      "title": "A Task's Peek edits For",
+      "url": "https://github.com/grimfeld/lifeline/issues/447",
+      "doneAt": "2026-11-15T18:19:43.000Z"
+    },
+    {
+      "id": "#456",
+      "title": "People: Given and Family names, and Households whose links count for their members",
+      "url": "https://github.com/grimfeld/lifeline/issues/456",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#457",
+      "title": "People: Given name and Family name on a Person",
+      "url": "https://github.com/grimfeld/lifeline/issues/457",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#458",
+      "title": "People: the Given name finds the Person ([[Anne]])",
+      "url": "https://github.com/grimfeld/lifeline/issues/458",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#459",
+      "title": "People: tidy-up of given-name aliases",
+      "url": "https://github.com/grimfeld/lifeline/issues/459",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#460",
+      "title": "People: Households",
+      "url": "https://github.com/grimfeld/lifeline/issues/460",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#461",
+      "title": "People: a Household link reaches its members",
+      "url": "https://github.com/grimfeld/lifeline/issues/461",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#462",
+      "title": "People: Household membership since and until",
+      "url": "https://github.com/grimfeld/lifeline/issues/462",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#463",
+      "title": "People: choose a Household in an Event's With",
+      "url": "https://github.com/grimfeld/lifeline/issues/463",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#464",
+      "title": "People: a Family name suggests joining a Household",
+      "url": "https://github.com/grimfeld/lifeline/issues/464",
+      "doneAt": "2026-11-15T21:55:36.000Z"
+    },
+    {
+      "id": "#450",
+      "title": "A Command's link argument names People (and any Document) by id, title or alias; agents can set With and For",
+      "url": "https://github.com/grimfeld/lifeline/issues/450",
+      "doneAt": "2026-11-15T22:29:14.000Z"
+    },
+    {
+      "id": "#451",
+      "title": "Link arguments match aliases, fold accents and list ids when ambiguous",
+      "url": "https://github.com/grimfeld/lifeline/issues/451",
+      "doneAt": "2026-11-15T22:29:14.000Z"
+    },
+    {
+      "id": "#452",
+      "title": "An agent adds an Event with People: a list-of-links argument and With on calendar_add_event",
+      "url": "https://github.com/grimfeld/lifeline/issues/452",
+      "doneAt": "2026-11-15T22:29:14.000Z"
+    },
+    {
+      "id": "#453",
+      "title": "tasks_add, ledger_add and the Library's add Commands take People",
+      "url": "https://github.com/grimfeld/lifeline/issues/453",
+      "doneAt": "2026-11-15T22:29:14.000Z"
+    },
+    {
+      "id": "#454",
+      "title": "Macros fill a list of People",
+      "url": "https://github.com/grimfeld/lifeline/issues/454",
+      "doneAt": "2026-11-15T22:29:14.000Z"
+    },
+    {
+      "id": "#472",
+      "title": "Test that a link argument finds names only in the call's Workspace",
+      "url": "https://github.com/grimfeld/lifeline/issues/472",
+      "doneAt": "2026-11-15T22:29:14.000Z"
+    },
+    {
+      "id": "PR #542",
+      "title": "Ship reviewed PRs through a ship label and a scheduled batch (ADR 0126)",
+      "url": "https://github.com/grimfeld/lifeline/pull/542",
+      "doneAt": "2026-11-18T09:53:33.000Z"
+    },
+    {
+      "id": "PR #552",
+      "title": "Ship: read Dependabot metadata without a third-party action",
+      "url": "https://github.com/grimfeld/lifeline/pull/552",
+      "doneAt": "2026-11-18T12:33:49.000Z"
+    },
+    {
+      "id": "#497",
+      "title": "Attached blockers: one-off Time blockers that follow their Event",
+      "url": "https://github.com/grimfeld/lifeline/issues/497",
+      "doneAt": "2026-11-18T12:33:49.000Z"
+    },
+    {
+      "id": "#517",
+      "title": "Attach a blocker before or after an Event, and it follows when the Event moves",
+      "url": "https://github.com/grimfeld/lifeline/issues/517",
+      "doneAt": "2026-11-18T12:33:49.000Z"
+    },
+    {
+      "id": "#518",
+      "title": "Attached blocker: its Peek, Detach, and dragging it by hand",
+      "url": "https://github.com/grimfeld/lifeline/issues/518",
+      "doneAt": "2026-11-18T12:33:49.000Z"
+    },
+    {
+      "id": "#519",
+      "title": "Attached blockers when their Event is deleted, made all day, or moved to another Workspace",
+      "url": "https://github.com/grimfeld/lifeline/issues/519",
+      "doneAt": "2026-11-18T12:33:49.000Z"
+    },
+    {
+      "id": "PR #554",
+      "title": "Ship: take conflicting PRs out of the landing queue",
+      "url": "https://github.com/grimfeld/lifeline/pull/554",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#530",
+      "title": "One Form per type: an Event is added and edited through one Form, and everything on the hours opens its Peek",
+      "url": "https://github.com/grimfeld/lifeline/issues/530",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#531",
+      "title": "ADR and coding standard: a built-in type has one Form, used to add and to edit",
+      "url": "https://github.com/grimfeld/lifeline/issues/531",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#532",
+      "title": "One Event Form: the Event dialog adds and the Peek edits through the same Fields",
+      "url": "https://github.com/grimfeld/lifeline/issues/532",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#533",
+      "title": "Test: a type's add Command takes every Field of the type, or says why not",
+      "url": "https://github.com/grimfeld/lifeline/issues/533",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#534",
+      "title": "Event Form: quick timing controls in its day and time Fields",
+      "url": "https://github.com/grimfeld/lifeline/issues/534",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#535",
+      "title": "Event dialog: start from a given time, Event templates above the Form",
+      "url": "https://github.com/grimfeld/lifeline/issues/535",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#536",
+      "title": "Clicking an Event on the hours opens its Peek; closing a Peek leaves one timing Undo",
+      "url": "https://github.com/grimfeld/lifeline/issues/536",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#537",
+      "title": "A Task's Time block or untimed chip on the hours opens the Task's Peek, with the block's timing",
+      "url": "https://github.com/grimfeld/lifeline/issues/537",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#538",
+      "title": "Time blockers and other Apps' Timed items open their Peek, iCal items a read-only card; the hours editor goes",
+      "url": "https://github.com/grimfeld/lifeline/issues/538",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "#539",
+      "title": "An empty hour opens the Event dialog, with \"Or place here\"; the add-at-hour popover goes",
+      "url": "https://github.com/grimfeld/lifeline/issues/539",
+      "doneAt": "2026-11-18T13:54:24.000Z"
+    },
+    {
+      "id": "PR #556",
+      "title": "Ship: document the design labels",
+      "url": "https://github.com/grimfeld/lifeline/pull/556",
+      "doneAt": "2026-11-18T14:27:19.000Z"
+    },
+    {
+      "id": "#558",
+      "title": "The e2e gate runs desktop flows; phone runs by tag; screens, a11y-names and Demo run nightly",
+      "url": "https://github.com/grimfeld/lifeline/issues/558",
+      "doneAt": "2026-11-18T17:22:27.000Z"
+    },
+    {
+      "id": "#565",
+      "title": "Screens, a11y-names and Demo run nightly, not in the delivery gate",
+      "url": "https://github.com/grimfeld/lifeline/issues/565",
+      "doneAt": "2026-11-18T17:22:27.000Z"
+    },
+    {
+      "id": "#566",
+      "title": "Behaviour cases run at desktop width unless tagged for phone, checked by a script test",
+      "url": "https://github.com/grimfeld/lifeline/issues/566",
+      "doneAt": "2026-11-18T17:22:27.000Z"
+    },
+    {
+      "id": "#567",
+      "title": "A red nightly e2e run opens or updates a ready-for-agent issue",
+      "url": "https://github.com/grimfeld/lifeline/issues/567",
+      "doneAt": "2026-11-18T17:22:27.000Z"
+    },
+    {
+      "id": "#559",
+      "title": "Journal, palette and key-binding flows keep one e2e case each; their logic lives in unit tests",
+      "url": "https://github.com/grimfeld/lifeline/issues/559",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#568",
+      "title": "The Journal calendar keeps one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/568",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#569",
+      "title": "The Journal's keyboard and palette routes keep one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/569",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#570",
+      "title": "Palette inline arguments and Key bindings keep one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/570",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#562",
+      "title": "People flows keep one e2e case each; duplicates and unit-covered cases go",
+      "url": "https://github.com/grimfeld/lifeline/issues/562",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#578",
+      "title": "Adding and editing a Person keeps one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/578",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#579",
+      "title": "Occasions, Households and a Person's other links keep one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/579",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#561",
+      "title": "Peek and Work page flows keep one e2e case per pattern; one-field Peek edits become component tests",
+      "url": "https://github.com/grimfeld/lifeline/issues/561",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#574",
+      "title": "A Peek component-test helper, proven on the culture Peeks",
+      "url": "https://github.com/grimfeld/lifeline/issues/574",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#575",
+      "title": "Money and progress Peek edits become component tests",
+      "url": "https://github.com/grimfeld/lifeline/issues/575",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#576",
+      "title": "Writing Peek edits become component tests",
+      "url": "https://github.com/grimfeld/lifeline/issues/576",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#577",
+      "title": "Peek stack, Task and Event Peeks, and Work pages keep one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/577",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#560",
+      "title": "Date, time, event and money flows keep one e2e case each; their logic moves to unit tests",
+      "url": "https://github.com/grimfeld/lifeline/issues/560",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#571",
+      "title": "Time and Date fields keep one e2e call site each",
+      "url": "https://github.com/grimfeld/lifeline/issues/571",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#572",
+      "title": "Adding and spanning an Event keeps one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/572",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#573",
+      "title": "Money dialogs keep one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/573",
+      "doneAt": "2026-11-18T17:33:31.000Z"
+    },
+    {
+      "id": "#563",
+      "title": "Knowledge, macros, handoff, selection and bases flows keep one e2e case each",
+      "url": "https://github.com/grimfeld/lifeline/issues/563",
+      "doneAt": "2026-11-18T18:14:49.000Z"
+    },
+    {
+      "id": "#580",
+      "title": "Knowledge flows keep one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/580",
+      "doneAt": "2026-11-18T18:14:49.000Z"
+    },
+    {
+      "id": "#581",
+      "title": "Macros keep one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/581",
+      "doneAt": "2026-11-18T18:14:49.000Z"
+    },
+    {
+      "id": "#582",
+      "title": "Handoff keeps one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/582",
+      "doneAt": "2026-11-18T18:14:49.000Z"
+    },
+    {
+      "id": "#583",
+      "title": "Selection menu, Bases and the small specs keep one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/583",
+      "doneAt": "2026-11-18T18:14:49.000Z"
+    },
+    {
+      "id": "#584",
+      "title": "Opening and retiming from the Schedule keeps one e2e case per flow",
+      "url": "https://github.com/grimfeld/lifeline/issues/584",
+      "doneAt": "2026-11-18T18:14:49.000Z"
+    },
+    {
+      "id": "PR #598",
+      "title": "Peek timing modules: names that differ from their components by more than case",
+      "url": "https://github.com/grimfeld/lifeline/pull/598",
+      "doneAt": "2026-11-18T18:42:10.000Z"
+    },
+    {
+      "id": "#487",
+      "title": "Places: the Atlas App, Place, an Event's At, and the World Module (ADR 0119)",
+      "url": "https://github.com/grimfeld/lifeline/issues/487",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#494",
+      "title": "Places: land ADR 0119 and the glossary (Place, World, an Event's At)",
+      "url": "https://github.com/grimfeld/lifeline/issues/494",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#495",
+      "title": "World: the People Module is retitled World",
+      "url": "https://github.com/grimfeld/lifeline/issues/495",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#499",
+      "title": "Places: the Atlas App and Place — add, list, link",
+      "url": "https://github.com/grimfeld/lifeline/issues/499",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#500",
+      "title": "Places: a Place's address and the World map",
+      "url": "https://github.com/grimfeld/lifeline/issues/500",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#501",
+      "title": "Places: Here — add the place I'm standing in",
+      "url": "https://github.com/grimfeld/lifeline/issues/501",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#502",
+      "title": "Places: an Event's At (a Place, or a Person's home)",
+      "url": "https://github.com/grimfeld/lifeline/issues/502",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#503",
+      "title": "Places: Visited and a Place's timeline",
+      "url": "https://github.com/grimfeld/lifeline/issues/503",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#504",
+      "title": "Places: To try and closed",
+      "url": "https://github.com/grimfeld/lifeline/issues/504",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#505",
+      "title": "Places: an Event At a place stands on the map",
+      "url": "https://github.com/grimfeld/lifeline/issues/505",
+      "doneAt": "2026-11-18T19:16:06.000Z"
+    },
+    {
+      "id": "#596",
+      "title": "Parallel e2e runs wait for a free slot instead of running the machine out of memory",
+      "url": "https://github.com/grimfeld/lifeline/issues/596",
+      "doneAt": "2026-11-19T00:43:43.000Z"
+    },
+    {
+      "id": "#607",
+      "title": "Slot limiter for parallel e2e runs",
+      "url": "https://github.com/grimfeld/lifeline/issues/607",
+      "doneAt": "2026-11-19T00:43:43.000Z"
+    },
+    {
+      "id": "#602",
+      "title": "People: add family Ties in one tap from presets",
+      "url": "https://github.com/grimfeld/lifeline/issues/602",
+      "doneAt": "2026-11-19T00:43:44.000Z"
+    },
+    {
+      "id": "#604",
+      "title": "People: log an Exchange (a call, video call, message or letter)",
+      "url": "https://github.com/grimfeld/lifeline/issues/604",
+      "doneAt": "2026-11-19T00:43:44.000Z"
+    },
+    {
+      "id": "#564",
+      "title": "The four delivery shards finish together and the e2e gate takes about 12 minutes",
+      "url": "https://github.com/grimfeld/lifeline/issues/564",
+      "doneAt": "2026-11-19T00:43:44.000Z"
+    },
+    {
+      "id": "#585",
+      "title": "The four delivery shards finish within 3 minutes of each other and the gate takes about 12 minutes",
+      "url": "https://github.com/grimfeld/lifeline/issues/585",
+      "doneAt": "2026-11-19T00:43:44.000Z"
+    },
+    {
+      "id": "#605",
+      "title": "People: Talked Reports, and Drifting ranks by when you were last in touch",
+      "url": "https://github.com/grimfeld/lifeline/issues/605",
+      "doneAt": "2026-11-19T00:43:44.000Z"
+    },
+    {
+      "id": "#606",
+      "title": "People: a Person's page shows what they told you Last time",
+      "url": "https://github.com/grimfeld/lifeline/issues/606",
+      "doneAt": "2026-11-19T00:43:44.000Z"
+    },
+    {
+      "id": "#603",
+      "title": "People: the Ties card suggests the Ties that follow",
+      "url": "https://github.com/grimfeld/lifeline/issues/603",
+      "doneAt": "2026-11-19T00:43:44.000Z"
     }
   ],
   "caseStudyCandidates": [
     {
-      "ticket": "PR #88",
+      "ticket": "#302",
+      "criteria": [
+        "largest deletion"
+      ]
+    },
+    {
+      "ticket": "#404",
       "criteria": [
         "largest ticket"
       ]
     },
     {
-      "ticket": "#196",
+      "ticket": "#530",
       "criteria": [
         "fewest human messages for its size"
-      ]
-    },
-    {
-      "ticket": "#302",
-      "criteria": [
-        "largest deletion"
       ]
     }
   ]
